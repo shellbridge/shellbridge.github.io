@@ -169,12 +169,16 @@
       <div class="container">
         <h2>Download</h2>
         <p class="section-lead">Install the daemon, then add the extension from your browser's store or load it unpacked.</p>
-        <p class="fine center" id="dl-version" aria-live="polite"></p>
+        <!-- downloads:start -->
+        <p class="fine center" id="dl-version" aria-live="polite">Latest release: v0.0.1 · 2026-12-17</p>
         <div class="downloads">
-          <div class="dl-card muted" data-platform="windows">
+          <div class="dl-card" data-platform="windows">
             <h3>Windows</h3>
             <p>Installer for Windows 10 and 11.</p>
-            <div class="dl-slot"><span class="btn btn-disabled">Coming soon</span></div>
+            <div class="dl-slot">
+              <a class="btn btn-primary" href="downloads/ShellBridge-Setup.exe" download>Download ShellBridge-Setup.exe</a>
+              <p class="dl-meta">4.1 MB · SHA-256 <code>f01c8c8b740fba1342c79c3178ba814bd9659201c88479051e0d5b4fee5d8511</code></p>
+            </div>
             <p class="fine">Run the installer as your normal user account.</p>
           </div>
           <div class="dl-card muted" data-platform="macos">
@@ -182,12 +186,22 @@
             <p>Package installer.</p>
             <div class="dl-slot"><span class="btn btn-disabled">Coming soon</span></div>
           </div>
-          <div class="dl-card muted" data-platform="linux">
+          <div class="dl-card" data-platform="linux">
             <h3>Linux</h3>
             <p>.deb and .rpm packages.</p>
-            <div class="dl-slot"><span class="btn btn-disabled">Coming soon</span></div>
+            <div class="dl-slot">
+              <a class="btn btn-primary" href="downloads/shellbridge_0.0.1_linux_amd64.deb" download>Download shellbridge_0.0.1_linux_amd64.deb</a>
+              <p class="dl-meta">3.4 MB · SHA-256 <code>ed53e00299fe099bf95fb8b6b9d6f2e24d981e1abf6d7946114c580ccecaba4c</code></p>
+              <a class="btn btn-primary" href="downloads/shellbridge_0.0.1_linux_arm64.deb" download>Download shellbridge_0.0.1_linux_arm64.deb</a>
+              <p class="dl-meta">3.1 MB · SHA-256 <code>1399d81e48af0279e756ddc0a48daa06a13536fe558aa86e84b097e50e2a5eb9</code></p>
+              <a class="btn btn-primary" href="downloads/shellbridge_0.0.1_linux_amd64.rpm" download>Download shellbridge_0.0.1_linux_amd64.rpm</a>
+              <p class="dl-meta">3.5 MB · SHA-256 <code>df7cd6225329d57502acbfb50d5bf745c43ec25d4ff878dd66a5546d416e1e71</code></p>
+              <a class="btn btn-primary" href="downloads/shellbridge_0.0.1_linux_arm64.rpm" download>Download shellbridge_0.0.1_linux_arm64.rpm</a>
+              <p class="dl-meta">3.2 MB · SHA-256 <code>48247c9e51e0f0b517c41c7eac35f09a01df2206166f43df202188b1b00a8ab8</code></p>
+            </div>
           </div>
         </div>
+        <!-- downloads:end -->
         <p class="fine center">
           Checksums and release notes will be published alongside each installer.
           Questions about an install? Write to <a href="mailto:support@dpax.fr">support@dpax.fr</a>.

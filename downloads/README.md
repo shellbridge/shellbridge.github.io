@@ -8,6 +8,8 @@ This folder is generated. The daemon release workflow (`shellbridge-daemon/.gith
 | Linux | `.deb` and `.rpm` packages |
 | macOS | Not yet published |
 
-`manifest.json` describes the current release: version, tag, publish time, and for each file its platform, name, size in bytes and SHA-256 hash. The Download section of the site (`js/main.js`) reads it and shows one button per file, with the hash under it.
+`manifest.json` describes the current release: version, tag, publish time, and for each file its platform, name, size in bytes and SHA-256 hash.
+
+The same step rewrites the Download section of `index.html`, between the `downloads:start` and `downloads:end` comments, from the manifest. The buttons and hashes are plain HTML, so they show without JavaScript. Card titles and descriptions are kept in `publish-downloads.sh`, in its render function.
 
 This README is kept by the publish step.
