@@ -1,0 +1,37 @@
+{
+  "version": "0.0.1",
+  "tag": "v0.0.1",
+  "published": "2026-12-17T11:29:16Z",
+  "files": [
+    {
+      "platform": "windows",
+      "name": "ShellBridge-Setup.exe",
+      "size": 4304920,
+      "sha256": "f01c8c8b740fba1342c79c3178ba814bd9659201c88479051e0d5b4fee5d8511"
+    },
+    {
+      "platform": "linux",
+      "name": "shellbridge_0.0.1_linux_amd64.deb",
+      "size": 3582556,
+      "sha256": "ed53e00299fe099bf95fb8b6b9d6f2e24d981e1abf6d7946114c580ccecaba4c"
+    },
+    {
+      "platform": "linux",
+      "name": "shellbridge_0.0.1_linux_arm64.deb",
+      "size": 3276380,
+      "sha256": "1399d81e48af0279e756ddc0a48daa06a13536fe558aa86e84b097e50e2a5eb9"
+    },
+    {
+      "platform": "linux",
+      "name": "shellbridge_0.0.1_linux_amd64.rpm",
+      "size": 3686257,
+      "sha256": "df7cd6225329d57502acbfb50d5bf745c43ec25d4ff878dd66a5546d416e1e71"
+    },
+    {
+      "platform": "linux",
+      "name": "shellbridge_0.0.1_linux_arm64.rpm",
+      "size": 3361956,
+      "sha256": "48247c9e51e0f0b517c41c7eac35f09a01df2206166f43df202188b1b00a8ab8"
+    }
+  ]
+}
