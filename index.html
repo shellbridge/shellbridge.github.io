@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ShellBridge — Bridge your web chat models to your local shell</title>
+  <meta name="description" content="ShellBridge is a local daemon and browser extension that lets web chat models work with your local shell, inside a workspace you choose and with every command under your approval.">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/icons/32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/icons/16.png">
+  <link rel="apple-touch-icon" href="images/icons/128.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#top" class="brand" aria-label="ShellBridge home">
+        <img src="images/icons/48.png" width="32" height="32" alt="">
+        <span>ShellBridge</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#providers">Providers</a>
+        <a href="#download">Download</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Local shell &middot; Web chat models &middot; You stay in control</p>
+        <h1>Give your chat model a <span class="grad">bridge</span> to your machine.</h1>
+        <p class="lead">
+          ShellBridge is a small local daemon plus a browser extension. Your web chat model can run
+          shell commands on your computer, inside a workspace you choose, and every command waits for
+          your approval before it runs.
+        </p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#download">Download the daemon</a>
+          <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="term">
+            <div class="term-bar"><span></span><span></span><span></span></div>
+            <pre class="term-body"><span class="prompt">└─$</span> <span class="cmd">shellbridge status</span>
+<span class="dim">Service:</span>  not installed
+<span class="dim">Port:</span>     127.0.0.1:43110
+<span class="dim">Source:</span>   https://sandbox-api.polar.sh <span class="dim">(organization &lt;redacted&gt;)</span>
+<span class="dim">License:</span>  <span class="ok">valid, plan pro, expires never</span>
+<span class="dim">Daemon:</span>   <span class="ok">reachable</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Why ShellBridge</h2>
+        <p class="section-lead">Built to be useful to the model and safe for the machine it runs on.</p>
+        <div class="grid">
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#9654;</div>
+            <h3>Real shell access</h3>
+            <p>Models run real commands on your machine: build, test, search, edit, inspect logs. No copy-paste loop.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#128274;</div>
+            <h3>Approval for every command</h3>
+            <p>Each command appears in the panel first. Approve it, deny it, or whitelist a path for the current conversation only.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#128193;</div>
+            <h3>Workspace boundary</h3>
+            <p>Set a workspace folder and the daemon keeps commands inside it. The default is the folder you start it from.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#127968;</div>
+            <h3>Local only</h3>
+            <p>The daemon listens on <code>127.0.0.1</code> only and authenticates every request with a token stored in your home folder.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#128101;</div>
+            <h3>Runs as you</h3>
+            <p>Installed as a background service for your user account. Never as root or SYSTEM.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#9889;</div>
+            <h3>Knows its machine</h3>
+            <p>The first prompt carries OS, architecture, shell, and working directory, so the model writes commands that fit your system.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#9201;</div>
+            <h3>Bounded output</h3>
+            <p>Commands time out and output is capped, so a runaway process can't flood the chat or hang the bridge.</p>
+          </article>
+          <article class="card">
+            <div class="icon" aria-hidden="true">&#129513;</div>
+            <h3>Works in Chrome and Firefox</h3>
+            <p>One extension source tree, packaged for the Chrome Web Store and addons.mozilla.org.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section alt">
+      <div class="container">
+        <h2>How it works</h2>
+        <p class="section-lead">Three parts, one loop, nothing leaves your machine except the chat itself.</p>
+        <ol class="steps">
+          <li>
+            <span class="step-num">1</span>
+            <h3>Install the daemon</h3>
+            <p>Run the installer. It registers a background service under your account and saves a token to your home folder.</p>
+          </li>
+          <li>
+            <span class="step-num">2</span>
+            <h3>Connect the extension</h3>
+            <p>Paste the token into the ShellBridge popup, test the connection, and open a supported chat page.</p>
+          </li>
+          <li>
+            <span class="step-num">3</span>
+            <h3>Approve and go</h3>
+            <p>The model proposes a command, you approve it, and the result goes back into the conversation.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="providers" class="section">
+      <div class="container">
+        <h2>Supported chat providers</h2>
+        <p class="section-lead">Gemini is free. The other providers need an activated license key.</p>
+        <div class="providers">
+          <div class="provider">
+            <h3>Gemini</h3>
+            <p class="host">gemini.google.com</p>
+            <span class="badge free">Free</span>
+          </div>
+          <div class="provider">
+            <h3>ChatGPT</h3>
+            <p class="host">chatgpt.com</p>
+            <span class="badge paid">License</span>
+          </div>
+          <div class="provider">
+            <h3>DeepSeek</h3>
+            <p class="host">chat.deepseek.com</p>
+            <span class="badge paid">License</span>
+          </div>
+          <div class="provider">
+            <h3>Copilot</h3>
+            <p class="host">copilot.com &middot; copilot.cloud.microsoft</p>
+            <span class="badge paid">License</span>
+          </div>
+          <div class="provider">
+            <h3>Claude</h3>
+            <p class="host">claude.ai</p>
+            <span class="badge preview">Preview</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" class="section alt">
+      <div class="container">
+        <h2>Download</h2>
+        <p class="section-lead">Install the daemon, then add the extension from your browser's store or load it unpacked.</p>
+        <div class="downloads">
+          <div class="dl-card">
+            <h3>Windows</h3>
+            <p>Installer for Windows 10 and 11.</p>
+            <a class="btn btn-primary" href="downloads/ShellBridge-Setup.exe" download>Download ShellBridge-Setup.exe</a>
+            <p class="fine">Run the installer as your normal user account.</p>
+          </div>
+          <div class="dl-card muted">
+            <h3>macOS</h3>
+            <p>Package installer.</p>
+            <span class="btn btn-disabled">Coming soon</span>
+          </div>
+          <div class="dl-card muted">
+            <h3>Linux</h3>
+            <p>.deb and .rpm packages, or the install script.</p>
+            <span class="btn btn-disabled">Coming soon</span>
+          </div>
+        </div>
+        <p class="fine center">
+          Checksums and release notes will be published alongside each installer.
+          Questions about an install? Write to <a href="mailto:support@dpax.fr">support@dpax.fr</a>.
+        </p>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Does the daemon send my files anywhere?</summary>
+          <p>The daemon only listens on your own machine. Commands run locally. What the chat model sees is the command output you approved, sent through the chat provider the way any message is.</p>
+        </details>
+        <details>
+          <summary>How do I get the extension token?</summary>
+          <p>Run this in a terminal on the machine where the daemon is installed:</p>
+          <pre class="faq-code"><code>shellbridge token</code></pre>
+          <p>The command creates the token the first time it runs and prints it. Copy the output, open the ShellBridge popup, paste it into <strong>Shared secret token</strong>, click <strong>Save Settings</strong>, and use <strong>Test Connection</strong>. Keep the token private: anyone who has it can send commands to your daemon.</p>
+        </details>
+        <details>
+          <summary>Can the model run anything without asking?</summary>
+          <p>No. Every command is shown in the extension panel with <strong>Deny</strong>, <strong>Whitelist This Path</strong>, and <strong>Approve &amp; Run</strong>. A whitelist applies to one web conversation and is cleared when the daemon restarts.</p>
+        </details>
+        <details>
+          <summary>What does the license cover?</summary>
+          <p>A license unlocks ChatGPT, Claude, DeepSeek, and Copilot. Enter your key in the popup with <strong>Activate</strong>, or run <code>shellbridge license activate &lt;key&gt;</code>. Keys are checked online and cached, so a short network outage won't interrupt you.</p>
+        </details>
+        <details>
+          <summary>Does it run as administrator?</summary>
+          <p>Never. The service runs under your user account, and the installer does not request root or SYSTEM rights.</p>
+        </details>
+        <details>
+          <summary>Which operating systems are supported?</summary>
+          <p>Windows has an installer today. macOS and Linux packages are on the way; the daemon itself is written to run on all three.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <div class="container center">
+        <h2>Need help?</h2>
+        <p class="section-lead">Installation problems, license questions, or feedback on a feature: we read every message.</p>
+        <a class="btn btn-primary" href="mailto:support@dpax.fr">support@dpax.fr</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand small">
+        <img src="images/icons/32.png" width="24" height="24" alt="">
+        <span>ShellBridge</span>
+      </div>
+      <p>&copy; <span id="year"></span> DPAX</p>
+      <a href="mailto:support@dpax.fr">support@dpax.fr</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
