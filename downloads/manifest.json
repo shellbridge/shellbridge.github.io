@@ -1,37 +1,37 @@
 {
-  "version": "0.0.3",
-  "tag": "v0.0.3",
-  "published": "2026-12-17T12:48:20Z",
+  "version": "0.0.4",
+  "tag": "v0.0.4",
+  "published": "2026-12-17T20:23:22Z",
   "files": [
     {
       "platform": "windows",
       "name": "ShellBridge-Setup.exe",
-      "size": 4304689,
-      "sha256": "ff6b862fab1460edff9d1c0597b4e79aa9ecf13d55cf8c970ee544482a135e9c"
+      "size": 2390562,
+      "sha256": "d89c556f96f491d6cbf8c0c9e6c0d9261ad8c40299b1b1489b23bab847bd7dac"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.3_linux_amd64.deb",
-      "size": 3582550,
-      "sha256": "b62feddd8480b7d43fa7364d66a530675ba2c24ac1b5a60f2cf62f1c5c992ebf"
+      "name": "shellbridge_0.0.4_linux_amd64.deb",
+      "size": 3582540,
+      "sha256": "d70e8399833c2777addcd46063098a34777c8fe3589b1dacab1fe3d2b1d31d56"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.3_linux_arm64.deb",
-      "size": 3276378,
-      "sha256": "41648f5f1aed4c40ca018486c3dc6b7dcef420df3b2cfe7428adc720c3839879"
+      "name": "shellbridge_0.0.4_linux_arm64.deb",
+      "size": 3276374,
+      "sha256": "d8955471ec7a3f3b33c131ca49f8daaa4ca17e8f4c63f627c5abbd312533bbc0"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.3_linux_amd64.rpm",
-      "size": 3686256,
-      "sha256": "75cccdb9bdb5a6875903e738860b5e1a3904d3480e4d61ff74b771d700f2bf82"
+      "name": "shellbridge_0.0.4_linux_amd64.rpm",
+      "size": 3686246,
+      "sha256": "3970e667bcf78b9182f5b649aef1acae8f2e7da879b88d28bdf3ae2473a93efa"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.3_linux_arm64.rpm",
-      "size": 3361956,
-      "sha256": "cbfe656de776514745c075f96e4c4b59df24a7bbc6b001bda1b8b5381d618a65"
+      "name": "shellbridge_0.0.4_linux_arm64.rpm",
+      "size": 3361944,
+      "sha256": "1a50e401ed59962dd7d29780b2ccb838f90cc08cf90a7d6c859774b7ea74d102"
     }
   ]
 }
