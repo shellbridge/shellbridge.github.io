@@ -169,22 +169,23 @@
       <div class="container">
         <h2>Download</h2>
         <p class="section-lead">Install the daemon, then add the extension from your browser's store or load it unpacked.</p>
+        <p class="fine center" id="dl-version" aria-live="polite"></p>
         <div class="downloads">
-          <div class="dl-card">
+          <div class="dl-card muted" data-platform="windows">
             <h3>Windows</h3>
             <p>Installer for Windows 10 and 11.</p>
-            <a class="btn btn-primary" href="downloads/ShellBridge-Setup.exe" download>Download ShellBridge-Setup.exe</a>
+            <div class="dl-slot"><span class="btn btn-disabled">Coming soon</span></div>
             <p class="fine">Run the installer as your normal user account.</p>
           </div>
-          <div class="dl-card muted">
+          <div class="dl-card muted" data-platform="macos">
             <h3>macOS</h3>
             <p>Package installer.</p>
-            <span class="btn btn-disabled">Coming soon</span>
+            <div class="dl-slot"><span class="btn btn-disabled">Coming soon</span></div>
           </div>
-          <div class="dl-card muted">
+          <div class="dl-card muted" data-platform="linux">
             <h3>Linux</h3>
-            <p>.deb and .rpm packages, or the install script.</p>
-            <span class="btn btn-disabled">Coming soon</span>
+            <p>.deb and .rpm packages.</p>
+            <div class="dl-slot"><span class="btn btn-disabled">Coming soon</span></div>
           </div>
         </div>
         <p class="fine center">
