@@ -115,19 +115,25 @@
           <li>
             <span class="step-num">1</span>
             <h3>Install the daemon</h3>
-            <p>Run the installer. It registers a background service under your account and saves a token to your home folder.</p>
+            <p>Run the installer for your platform. It registers a background service under your user account, never as root or SYSTEM. The service listens only on <code>127.0.0.1</code>, on your own machine, and keeps a private token in your home folder. Check it any time with <code>shellbridge status</code>.</p>
           </li>
           <li>
             <span class="step-num">2</span>
             <h3>Connect the extension</h3>
-            <p>Paste the token into the ShellBridge popup, test the connection, and open a supported chat page.</p>
+            <p>Add the extension from your browser's store or load it unpacked. Paste the token into the ShellBridge popup, save it, and test the connection. Then open a supported chat page and insert the first prompt from the panel. That prompt teaches the model the command format and tells it which machine it runs on: OS, shell, workspace, and user.</p>
           </li>
           <li>
             <span class="step-num">3</span>
-            <h3>Approve and go</h3>
-            <p>The model proposes a command, you approve it, and the result goes back into the conversation.</p>
+            <h3>Approve each command</h3>
+            <p>When the model needs your machine, it writes a <code>&lt;shell_call&gt;</code> block. The extension catches it and holds it: nothing runs yet. You choose <strong>Deny</strong>, <strong>Whitelist This Path</strong>, or <strong>Approve &amp; Run</strong>. A whitelist trusts that working directory for this conversation only.</p>
+          </li>
+          <li>
+            <span class="step-num">4</span>
+            <h3>Result goes back</h3>
+            <p>Approved commands run through the daemon inside your workspace, with a timeout and an output cap so a runaway process can't hang the bridge. The output returns to the chat as a <code>&lt;shell_result&gt;</code>, and the model continues from there.</p>
           </li>
         </ol>
+        <p class="fine center">Gemini is free. ChatGPT, Claude, DeepSeek, and Copilot need a license, which you enter in the popup.</p>
       </div>
     </section>
 
@@ -168,7 +174,7 @@
     <section id="download" class="section alt">
       <div class="container">
         <h2>Download</h2>
-        <p class="section-lead">Install the daemon, then add the extension from your browser's store or load it unpacked.</p>
+        <p class="section-lead">Install the daemon, then add the extension from your browser's store or load it unpacked from the <a href="https://github.com/shellbridge/shellbridge-ext" target="_blank" rel="noopener">extension's GitHub project</a>.</p>
         <!-- downloads:start -->
         <p class="fine center" id="dl-version" aria-live="polite">Latest release: v0.0.3 · 2026-12-17</p>
         <div class="downloads">

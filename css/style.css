@@ -271,11 +271,12 @@ p { margin: 0 0 1em; }
 /* Downloads */
 .downloads {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 1.1rem;
   margin-bottom: 2rem;
 }
 .dl-card {
+  min-width: 0;
   background: linear-gradient(160deg, var(--surface), var(--bg-2));
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -283,14 +284,36 @@ p { margin: 0 0 1em; }
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
-  align-items: flex-start;
+  align-items: stretch;
+  overflow-wrap: anywhere;
 }
 .dl-card p { color: var(--muted); margin: 0; }
-.dl-card .btn { margin-top: 0.6rem; }
+.dl-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.6rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.dl-card .btn {
+  max-width: 100%;
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
 .dl-card .fine { margin-top: auto; }
 .dl-card.muted { opacity: 0.7; }
-.dl-card .dl-meta { font-size: 0.85rem; color: var(--muted); word-break: break-all; }
-.dl-card .dl-meta code { font-size: 0.8rem; }
+.dl-card .dl-meta { font-size: 0.85rem; color: var(--muted); word-break: break-all; min-width: 0; }
+.dl-card .dl-meta code {
+  font-size: 0.8rem;
+  display: inline-block;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
 
 /* FAQ */
 details {
