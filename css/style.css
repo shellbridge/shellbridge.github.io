@@ -297,6 +297,7 @@ p { margin: 0 0 1em; }
   max-width: 100%;
 }
 .dl-card .btn {
+  align-self: flex-start;
   max-width: 100%;
   min-width: 0;
   white-space: normal;
