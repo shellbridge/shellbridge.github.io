@@ -4,7 +4,7 @@ This folder is generated. The daemon release workflow (`shellbridge-daemon/.gith
 
 | Platform | Files published from the release |
 | --- | --- |
-| Windows | `ShellBridge-Setup.exe` |
+| Windows | `ShellBridge.exe` |
 | Linux | `.deb` and `.rpm` packages |
 | macOS | Not yet published |
 

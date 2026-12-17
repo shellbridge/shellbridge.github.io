@@ -115,7 +115,7 @@
           <li>
             <span class="step-num">1</span>
             <h3>Install the daemon</h3>
-            <p>Run the installer for your platform. It registers a background service under your user account, never as root or SYSTEM. The service listens only on <code>127.0.0.1</code>, on your own machine, and keeps a private token in your home folder. Check it any time with <code>shellbridge status</code>.</p>
+            <p>Run the daemon for your platform. On Windows, ShellBridge.exe needs no installer: double-click it. It runs under your user account, never as root or SYSTEM. The service listens only on <code>127.0.0.1</code>, on your own machine, and keeps a private token in your home folder. Check it any time with <code>shellbridge status</code>.</p>
           </li>
           <li>
             <span class="step-num">2</span>
@@ -238,11 +238,11 @@
         </details>
         <details>
           <summary>Does it run as administrator?</summary>
-          <p>Never. The service runs under your user account, and the installer does not request root or SYSTEM rights.</p>
+          <p>Never. The daemon runs under your user account and does not request root or SYSTEM rights.</p>
         </details>
         <details>
           <summary>Which operating systems are supported?</summary>
-          <p>Windows has an installer today. macOS and Linux packages are on the way; the daemon itself is written to run on all three.</p>
+          <p>Windows has a standalone ShellBridge.exe today. macOS and Linux packages are on the way; the daemon itself is written to run on all three.</p>
         </details>
       </div>
     </section>
