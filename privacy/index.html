@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — ShellBridge</title>
+  <meta name="description" content="How the ShellBridge browser extension and local daemon handle your data: nothing is sent to the developer, prompts and command output stay on your computer.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/icons/32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/icons/16.png">
+  <link rel="apple-touch-icon" href="../images/icons/128.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../" class="brand" aria-label="ShellBridge home">
+        <img src="../images/icons/48.png" width="32" height="32" alt="">
+        <span>ShellBridge</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="../#how-it-works">How it works</a>
+        <a href="../#download">Download</a>
+        <a href="../#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow">
+      <p class="eyebrow">Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p class="fine">Last updated: 19 December 2026</p>
+
+      <p>
+        This policy covers the ShellBridge browser extension, the ShellBridge local program
+        (the daemon and its native messaging host), and the ShellBridge website at
+        <a href="https://shellbridge.dpax.fr/">shellbridge.dpax.fr</a>. ShellBridge is published by DPAX.
+      </p>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>ShellBridge does not send your prompts, chat content, command output or files to DPAX or to any server we run.</li>
+        <li>The extension makes no network requests of its own.</li>
+        <li>The only online check is the license validation for ChatGPT, Claude, DeepSeek and Copilot, made by the local program with Polar (see below).</li>
+        <li>The website uses no analytics, advertising, cookies or third-party scripts.</li>
+      </ul>
+
+      <h2>Data that stays on your computer</h2>
+      <p>
+        The extension reads the text of the chat page you use (Gemini, ChatGPT, Claude, DeepSeek or
+        Microsoft Copilot) so it can detect the command requests made by the model. It passes those
+        requests, the command output and the setup prompts to the ShellBridge local program on your
+        computer, through the browser's native messaging channel. The local program runs the
+        commands inside the workspace you configure and returns the output. This data is processed
+        only on your device. Nothing in it is transmitted to DPAX.
+      </p>
+
+      <h2>Data stored locally</h2>
+      <ul>
+        <li><strong>Extension storage</strong> (in your browser profile): the ON/OFF switch, the selected platform, and a record of commands already executed in each chat, so a command is not run twice after a reload.</li>
+        <li><strong>License cache</strong> (<code>~/.shellbridge/license.json</code>): after a successful license check, a signed record of the result, so the daemon can work during a short network outage.</li>
+      </ul>
+      <p>
+        Removing the extension clears its browser storage. Deleting <code>~/.shellbridge</code> removes the license cache.
+      </p>
+
+      <h2>License keys and Polar</h2>
+      <p>
+        ChatGPT, Claude, DeepSeek and Copilot require a license key. When you enter a key, the popup
+        passes it to the local program, which sends it to <a href="https://polar.sh/">Polar</a>
+        (<code>api.polar.sh</code>) to check it. Polar also handles purchases through the link in the
+        popup. Polar's privacy policy applies to that data. Gemini works without a license.
+      </p>
+
+      <h2>Website</h2>
+      <p>
+        The ShellBridge website sets no cookies and loads no analytics or advertising scripts. The
+        site is hosted on GitHub Pages, which handles standard web server logs under its own policy.
+      </p>
+
+      <h2>Third parties</h2>
+      <p>
+        When you use a chat provider, the text you send to it is governed by that provider's
+        privacy policy. ShellBridge does not control what the provider does with it.
+      </p>
+
+      <h2>Children</h2>
+      <p>ShellBridge is a developer tool and is not directed at children under 13.</p>
+
+      <h2>Changes</h2>
+      <p>
+        If this policy changes, the updated version is published on this page with a new
+        "last updated" date.
+      </p>
+
+      <h2>Contact</h2>
+      <p>Questions about this policy: <a href="mailto:support@dpax.fr">support@dpax.fr</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand small">
+        <img src="../images/icons/32.png" width="24" height="24" alt="">
+        <span>ShellBridge</span>
+      </div>
+      <p>&copy; <span id="year"></span> DPAX</p>
+      <a href="mailto:support@dpax.fr">support@dpax.fr</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
