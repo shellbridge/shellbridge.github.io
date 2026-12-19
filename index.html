@@ -48,8 +48,8 @@
           <div class="term">
             <div class="term-bar"><span></span><span></span><span></span></div>
             <pre class="term-body"><span class="prompt">└─$</span> <span class="cmd">shellbridge status</span>
-<span class="dim">Service:</span>  not installed
-<span class="dim">Port:</span>     127.0.0.1:43110
+<span class="dim">Host:</span>     registered for Chrome, Edge, Firefox
+<span class="dim">Transport:</span> native messaging (no port)
 <span class="dim">Source:</span>   https://sandbox-api.polar.sh <span class="dim">(organization &lt;redacted&gt;)</span>
 <span class="dim">License:</span>  <span class="ok">valid, plan pro, expires never</span>
 <span class="dim">Daemon:</span>   <span class="ok">reachable</span></pre>
@@ -81,12 +81,12 @@
           <article class="card">
             <div class="icon" aria-hidden="true">&#127968;</div>
             <h3>Local only</h3>
-            <p>The daemon listens on <code>127.0.0.1</code> only and authenticates every request with a token stored in your home folder.</p>
+            <p>The browser starts ShellBridge on demand and talks to it over native messaging. It opens no network port, so there is no token to manage.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true">&#128101;</div>
             <h3>Runs as you</h3>
-            <p>Installed as a background service for your user account. Never as root or SYSTEM.</p>
+            <p>Registered for your user account only, with no background service. Never as root or SYSTEM.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true">&#9889;</div>
@@ -115,12 +115,12 @@
           <li>
             <span class="step-num">1</span>
             <h3>Install the daemon</h3>
-            <p>Run the daemon for your platform. On Windows, ShellBridge.exe needs no installer: double-click it. It runs under your user account, never as root or SYSTEM. The service listens only on <code>127.0.0.1</code>, on your own machine, and keeps a private token in your home folder. Check it any time with <code>shellbridge status</code>.</p>
+            <p>Install ShellBridge for your platform. On Windows, ShellBridge.exe needs no installer: double-click it once. It registers the host for your browsers under your user account, never as root or SYSTEM, and then exits. On Linux, install the package and run <code>shellbridge install</code> once. Nothing listens on a network port.</p>
           </li>
           <li>
             <span class="step-num">2</span>
             <h3>Connect the extension</h3>
-            <p>Add the extension from your browser's store or load it unpacked. Paste the token into the ShellBridge popup, save it, and test the connection. Then open a supported chat page and insert the first prompt from the panel. That prompt teaches the model the command format and tells it which machine it runs on: OS, shell, workspace, and user.</p>
+            <p>Add the extension from your browser's store or load it unpacked. Open the ShellBridge popup and click Test Connection. Then open a supported chat page and insert the first prompt from the panel. That prompt teaches the model the command format and tells it which machine it runs on: OS, shell, workspace, and user.</p>
           </li>
           <li>
             <span class="step-num">3</span>
@@ -185,7 +185,7 @@
               <a class="btn btn-primary" href="downloads/ShellBridge.exe" download>Download ShellBridge.exe</a>
               <p class="dl-meta">6.8 MB · SHA-256 <code>c4720002ee05f480e95555796062cfc5d075e2bd3200842b2b7e8a866d925218</code></p>
             </div>
-            <p class="fine">Double-click it to start the daemon. No installer needed.</p>
+            <p class="fine">Double-click it once to register ShellBridge with your browsers. No installer needed.</p>
           </div>
           <div class="dl-card muted" data-platform="macos">
             <h3>macOS</h3>
@@ -234,10 +234,8 @@
           <p>The daemon only listens on your own machine. Commands run locally. What the chat model sees is the command output you approved, sent through the chat provider the way any message is.</p>
         </details>
         <details>
-          <summary>How do I get the extension token?</summary>
-          <p>Run this in a terminal on the machine where the daemon is installed:</p>
-          <pre class="faq-code"><code>shellbridge token</code></pre>
-          <p>The command creates the token the first time it runs and prints it. Copy the output, open the ShellBridge popup, paste it into <strong>Shared secret token</strong>, click <strong>Save Settings</strong>, and use <strong>Test Connection</strong>. Keep the token private: anyone who has it can send commands to your daemon.</p>
+          <summary>How do I connect the extension?</summary>
+          <p>Run ShellBridge once (Windows: double-click <strong>ShellBridge.exe</strong>; Linux: <code>shellbridge install</code>). Then open the ShellBridge popup and click <strong>Test Connection</strong>. There is no token or address to enter.</p>
         </details>
         <details>
           <summary>Can the model run anything without asking?</summary>
