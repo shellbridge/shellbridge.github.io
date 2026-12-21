@@ -1,37 +1,37 @@
 {
-  "version": "0.0.6",
-  "tag": "v0.0.6",
-  "published": "2026-12-19T20:35:14Z",
+  "version": "0.0.7",
+  "tag": "v0.0.7",
+  "published": "2026-12-21T07:02:56Z",
   "files": [
     {
       "platform": "windows",
       "name": "ShellBridge.exe",
-      "size": 9822720,
-      "sha256": "da65a9cea04e1095ed61aa52f887c186fc9ae2c277a3a9d738619c8fdbc682c1"
+      "size": 9823232,
+      "sha256": "90dbf768fc006cd03065fa9bc5e28e9f62fa190adb53b217eb8084702f0c410e"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.6_linux_amd64.deb",
-      "size": 2721650,
-      "sha256": "cc4247b17114e86f522b2795c1dcaccfdd2a74b5bb7d0d7545d060c25419cc4d"
+      "name": "shellbridge_0.0.7_linux_amd64.deb",
+      "size": 2722422,
+      "sha256": "739bfdb8c238de3bb9ad8b6884b1b69054c6a38d01369f66038c34572046e368"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.6_linux_arm64.deb",
-      "size": 2489924,
-      "sha256": "92399dd27b699b5df0ca354525e10122fa9397f7074ff983254f916c043af514"
+      "name": "shellbridge_0.0.7_linux_arm64.deb",
+      "size": 2490108,
+      "sha256": "4d1ad1871fd8973046343a792643d337a72880976837d1f8da8b2a76887aa59e"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.6_linux_amd64.rpm",
-      "size": 2795253,
-      "sha256": "005ab69d8f3b8ec0209a13020998c8850afd9523223744a62c749566ff375063"
+      "name": "shellbridge_0.0.7_linux_amd64.rpm",
+      "size": 2793682,
+      "sha256": "a3e71f9b27b23c7874103192b6a077c54b157c04752ade642f2160358c2d26bb"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.6_linux_arm64.rpm",
-      "size": 2553519,
-      "sha256": "5d17790a69ff6cb5850349d35e8d8132373f715ec4b52aa21a47b6a402d77fc9"
+      "name": "shellbridge_0.0.7_linux_arm64.rpm",
+      "size": 2554965,
+      "sha256": "634ed6148edda842faebe7e3319964bc7e85d40bd37e76a2f1d539e107032ec7"
     }
   ]
 }
