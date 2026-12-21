@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Use — ShellBridge</title>
+  <meta name="description" content="Terms of use for the ShellBridge browser extension, the ShellBridge local program and the ShellBridge website, including what to expect when a chat provider changes its interface.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/icons/32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/icons/16.png">
+  <link rel="apple-touch-icon" href="../images/icons/128.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../" class="brand" aria-label="ShellBridge home">
+        <img src="../images/icons/48.png" width="32" height="32" alt="">
+        <span>ShellBridge</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="../#how-it-works">How it works</a>
+        <a href="../#download">Download</a>
+        <a href="../#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow">
+      <p class="eyebrow">Legal</p>
+      <h1>Terms of Use</h1>
+      <p class="fine">Last updated: 21 December 2026</p>
+
+      <p>
+        These terms govern your use of the ShellBridge browser extension, the ShellBridge local program
+        (the daemon and its native messaging host), and the ShellBridge website at
+        <a href="https://shellbridge.dpax.fr/">shellbridge.dpax.fr</a>. ShellBridge is published by DPAX
+        ("we", "us"). By installing or using any part of ShellBridge, you accept these terms. If you do
+        not accept them, do not install or use ShellBridge.
+      </p>
+
+      <h2>Summary</h2>
+      <ul>
+        <li>ShellBridge lets a chat model propose shell commands that run on your own computer. You approve every command before it runs.</li>
+        <li>Gemini is free. ChatGPT, Claude, DeepSeek and Copilot require a license key.</li>
+        <li>Chat providers can change their websites at any time. When they do, ShellBridge can stop working for that provider for up to 24 hours. See <a href="#provider-changes">Changes to chat providers</a>.</li>
+        <li>You are responsible for the commands you approve and for the results on your machine.</li>
+      </ul>
+
+      <h2>The service</h2>
+      <p>
+        ShellBridge consists of three parts: the browser extension, which reads the chat page you use and
+        shows command requests in a panel; the local program, which runs approved commands inside the
+        workspace you configure and returns the output; and the website, which publishes downloads and
+        documentation. The local program and the extension run on your computer and in your browser. We do
+        not operate a server that runs commands for you.
+      </p>
+
+      <h2>Your account and license</h2>
+      <ul>
+        <li>Gemini works without a license. ChatGPT, Claude, DeepSeek and Copilot work only with an activated license key.</li>
+        <li>A license key is for your personal or internal use on the number of computers its activation allowance covers. Each activation registers one installation. Release an activation with <code>shellbridge license deactivate</code> before moving the key to another computer, or use the Polar customer portal.</li>
+        <li>Keep your key confidential. Do not share it, sell it, or publish it. You are responsible for any use made with your key.</li>
+        <li>Keys are checked online with Polar. A successful check is trusted for 24 hours. If the check cannot reach Polar, a cached result is tolerated for up to 7 days. After that, the paid providers stop working until a check succeeds.</li>
+        <li>The license cache file is signed for this machine. Copying it, editing it, or moving the clock backwards to extend a license is not permitted. Such a license is denied and must be checked again online.</li>
+        <li>Free use of Gemini is limited to 30 commands per minute. Requests above that limit are refused.</li>
+      </ul>
+
+      <h2 id="provider-changes">Changes to chat providers</h2>
+      <p>
+        ShellBridge reads and writes the pages of third-party chat services: Gemini, ChatGPT, Claude,
+        DeepSeek and Microsoft Copilot. We do not control those services. They can change their page
+        structure, layout, interface or behavior at any time, without notice to us or to you.
+      </p>
+      <p>
+        When a provider changes its front, ShellBridge may stop detecting command requests, inserting
+        prompts or showing the panel for that provider. Such an extension outage can last <strong>up to
+        24 hours</strong> for the affected provider while we identify the change and publish an update. During
+        an outage, other providers are not affected. We will work to restore the affected provider as
+        soon as we reasonably can, and we will say so on the website when an outage is known.
+      </p>
+      <p>
+        An outage caused by a provider's change is not a breach of these terms, and it does not by itself
+        entitle you to a refund. Where a license covers a provider that is out of service for longer than
+        24 hours because of a change on our side and not one on the provider's side, contact
+        <a href="mailto:support@dpax.fr">support@dpax.fr</a>.
+      </p>
+      <p>
+        Chat providers' own terms of service also apply to your use of their services. Using ShellBridge
+        does not give you any right to use those services beyond what their terms allow. Claude support is
+        in preview and may be incomplete.
+      </p>
+
+      <h2>Approving commands</h2>
+      <p>
+        ShellBridge does not run a command until you approve it in the panel. You can deny a command,
+        approve it once, or whitelist its working directory. A whitelist trusts that directory in every
+        conversation until it has gone 15 days without use, after which it is removed automatically.
+      </p>
+      <p>
+        Approved commands run with your own user rights. ShellBridge is not a sandbox. The workspace
+        boundary and the timeout and output limits reduce what a command can reach and how long it can run,
+        but they do not prevent a command from reading, changing or deleting files you are allowed to access,
+        or from using the network. You are responsible for reviewing each command before you approve it,
+        for keeping backups of your data, and for the effects of the commands you approve.
+      </p>
+      <p>
+        Chat models can make mistakes, and their output may be wrong, unsafe or unsuitable for your system.
+        Do not approve commands you do not understand.
+      </p>
+
+      <h2>Acceptable use</h2>
+      <p>You agree not to use ShellBridge to:</p>
+      <ul>
+        <li>break the law, or infringe the rights of others;</li>
+        <li>access, modify or damage computers, accounts or data that you do not own or are not authorized to use;</li>
+        <li>attack, overload or disrupt any service, including the chat providers and our website;</li>
+        <li>bypass, disable or forge the license check, or share or resell license keys;</li>
+        <li>remove or alter the license, attribution or notices of ShellBridge, except where the open-source license that applies to the source code allows it.</li>
+      </ul>
+
+      <h2>Open source</h2>
+      <p>
+        The source code of the extension and the daemon is published under the open-source licenses stated in
+        their repositories. Those licenses grant you rights to the code. They do not grant you rights to the
+        ShellBridge name, logo or the DPAX brand, and they do not waive the license requirement for the paid
+        features described above, which is enforced by the license check.
+      </p>
+
+      <h2>Downloads and updates</h2>
+      <p>
+        Download ShellBridge only from the ShellBridge website, the browser stores listed on it, or the
+        official GitHub releases. Check the published SHA-256 value before you run an installer. We may
+        release updates that change features or behavior. Updates are not guaranteed to be backwards
+        compatible.
+      </p>
+
+      <h2>Payments</h2>
+      <p>
+        Licenses are sold through <a href="https://polar.sh/">Polar</a>, which processes payments and invoices.
+        Prices, taxes and refund rules are those shown at checkout and in Polar's terms.
+      </p>
+
+      <h2>Third-party services</h2>
+      <p>
+        ShellBridge relies on the chat providers, Polar, GitHub, Google Chrome Web Store, Mozilla Add-ons
+        and your browser. Their terms and privacy policies apply to your use of them. We are not responsible
+        for their availability or conduct. The details of what ShellBridge sends and stores are in the
+        <a href="../privacy/">Privacy Policy</a>.
+      </p>
+
+      <h2>No affiliation</h2>
+      <p>
+        ShellBridge is an independent project. It is not affiliated with, endorsed by or sponsored by Google,
+        OpenAI, Anthropic, DeepSeek, Microsoft, Polar or Mozilla. Product names and logos belong to their owners
+        and are used only to identify the services that ShellBridge works with.
+      </p>
+
+      <h2>Disclaimer of warranties</h2>
+      <p>
+        ShellBridge is provided "as is" and "as available", without warranties of any kind, express or implied,
+        including merchantability, fitness for a particular purpose, non-infringement, and uninterrupted or
+        error-free operation. We do not guarantee that any chat provider will work with ShellBridge at any
+        given time.
+      </p>
+
+      <h2>Limitation of liability</h2>
+      <p>
+        To the maximum extent permitted by law, DPAX is not liable for any indirect, incidental, special,
+        consequential or punitive damages, or for any loss of data, profits or business, arising from your use
+        of ShellBridge or from a command you approved. Our total liability for any claim relating to
+        ShellBridge is limited to the amount you paid for your license in the twelve months before the claim,
+        or to 50 euros if you paid nothing. Nothing in these terms limits liability that cannot be limited by law.
+      </p>
+
+      <h2>Termination</h2>
+      <p>
+        You may stop using ShellBridge at any time by removing the extension, running
+        <code>ShellBridge.exe</code> or the package uninstaller for your system, and deleting
+        <code>~/.shellbridge</code>. We may suspend or end your access to a license if you breach these terms,
+        for example by sharing a key. Sections on license, liability, warranties and governing law survive
+        termination.
+      </p>
+
+      <h2>Changes to these terms</h2>
+      <p>
+        We may update these terms. The updated version is published on this page with a new "last updated"
+        date. Continued use of ShellBridge after the date means you accept the new terms.
+      </p>
+
+      <h2>Governing law</h2>
+      <p>
+        These terms are governed by French law. Disputes are subject to the exclusive jurisdiction of the
+        courts of France, without prejudice to any mandatory consumer rights you have in your country of
+        residence.
+      </p>
+
+      <h2>Contact</h2>
+      <p>Questions about these terms: <a href="mailto:support@dpax.fr">support@dpax.fr</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand small">
+        <img src="../images/icons/32.png" width="24" height="24" alt="">
+        <span>ShellBridge</span>
+      </div>
+      <p>&copy; <span id="year"></span> DPAX</p>
+      <a href="../privacy/">Privacy</a>
+      <a href="mailto:support@dpax.fr">support@dpax.fr</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
