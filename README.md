@@ -55,7 +55,7 @@ The page describes the current transport. Keep it accurate:
 | --- | --- |
 | Say the browser starts the host **on demand** through native messaging | Call the daemon a background service |
 | Say nothing listens on a network port and there is no token | Describe a loopback server |
-| Describe the Windows and Linux install steps | Ask visitors to paste a token anywhere |
+| Describe the Windows, Linux and macOS install steps | Ask visitors to paste a token anywhere |
 
 ### Install steps
 
@@ -63,7 +63,7 @@ The page describes the current transport. Keep it accurate:
 | --- | --- |
 | Windows | Double-click `ShellBridge.exe` once to register with the browsers |
 | Linux | Install the `.deb` or `.rpm`, then run `shellbridge install` |
-| macOS | **Not published yet** |
+| macOS | Extract `shellbridge_<version>_darwin_all.tar.gz`, then run `shellbridge install` in Terminal. One universal file for Intel and Apple Silicon |
 
 ---
 

@@ -6,7 +6,7 @@ This folder is generated. The daemon release workflow (`shellbridge-daemon/.gith
 | --- | --- |
 | Windows | `ShellBridge.exe` |
 | Linux | `.deb` and `.rpm` packages |
-| macOS | Not yet published |
+| macOS | `shellbridge_<version>_darwin_all.tar.gz`, one universal archive for Intel and Apple Silicon |
 
 `manifest.json` describes the current release: version, tag, publish time, and for each file its platform, name, size in bytes and SHA-256 hash.
 

@@ -117,7 +117,7 @@
           <li>
             <span class="step-num">1</span>
             <h3>Install the daemon</h3>
-            <p>Install ShellBridge for your platform. On Windows, ShellBridge.exe needs no installer: double-click it once. It registers the host for your browsers under your user account, never as root or SYSTEM, and then exits. On Linux, install the package and run <code>shellbridge install</code> once. Nothing listens on a network port.</p>
+            <p>Install ShellBridge for your platform. On Windows, ShellBridge.exe needs no installer: double-click it once. It registers the host for your browsers under your user account, never as root or SYSTEM, and then exits. On Linux, install the package and run <code>shellbridge install</code> once. On macOS, extract the archive and run <code>shellbridge install</code> in Terminal once. Nothing listens on a network port.</p>
           </li>
           <li>
             <span class="step-num">2</span>
@@ -191,8 +191,9 @@
           </div>
           <div class="dl-card muted" data-platform="macos">
             <h3>macOS</h3>
-            <p>Package installer.</p>
+            <p>Standalone program for macOS on Intel and Apple Silicon.</p>
             <div class="dl-slot"><span class="btn btn-disabled">Coming soon</span></div>
+            <p class="fine">Extract the archive, then run shellbridge install in Terminal to register ShellBridge with your browsers.</p>
           </div>
           <div class="dl-card" data-platform="linux">
             <h3>Linux</h3>
@@ -241,7 +242,7 @@
         </details>
         <details>
           <summary>How do I connect the extension?</summary>
-          <p>Run ShellBridge once (Windows: double-click <strong>ShellBridge.exe</strong>; Linux: <code>shellbridge install</code>). Then open the ShellBridge popup and click <strong>Test Connection</strong>. There is no token or address to enter.</p>
+          <p>Run ShellBridge once (Windows: double-click <strong>ShellBridge.exe</strong>; Linux and macOS: <code>shellbridge install</code>). Then open the ShellBridge popup and click <strong>Test Connection</strong>. There is no token or address to enter.</p>
         </details>
         <details>
           <summary>Can the model run anything without asking?</summary>
@@ -257,7 +258,7 @@
         </details>
         <details>
           <summary>Which operating systems are supported?</summary>
-          <p>Windows has a standalone ShellBridge.exe today. macOS and Linux packages are on the way; the daemon itself is written to run on all three.</p>
+          <p>Windows, Linux and macOS (Intel and Apple Silicon). Each stable release ships a standalone ShellBridge.exe for Windows, .deb and .rpm packages for Linux, and one macOS archive.</p>
         </details>
       </div>
     </section>
