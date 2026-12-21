@@ -71,7 +71,7 @@
           <article class="card">
             <div class="icon" aria-hidden="true">&#128274;</div>
             <h3>Approval for every command</h3>
-            <p>Each command appears in the panel first. Approve it, deny it, or whitelist a path for the current conversation only.</p>
+            <p>Each command appears in the panel first. Approve it, deny it, or whitelist a path so commands there run without asking. Whitelisted paths are removed after 15 days unused.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true">&#128193;</div>
@@ -125,7 +125,7 @@
           <li>
             <span class="step-num">3</span>
             <h3>Approve each command</h3>
-            <p>When the model needs your machine, it writes a <code>&lt;shell_call&gt;</code> block. The extension catches it and holds it: nothing runs yet. You choose <strong>Deny</strong>, <strong>Whitelist This Path</strong>, or <strong>Approve &amp; Run</strong>. A whitelist trusts that working directory for this conversation only.</p>
+            <p>When the model needs your machine, it writes a <code>&lt;shell_call&gt;</code> block. The extension catches it and holds it: nothing runs yet. You choose <strong>Deny</strong>, <strong>Whitelist This Path</strong>, or <strong>Approve &amp; Run</strong>. A whitelist trusts that working directory until it has gone 15 days unused, in every conversation.</p>
           </li>
           <li>
             <span class="step-num">4</span>
@@ -243,7 +243,7 @@
         </details>
         <details>
           <summary>Can the model run anything without asking?</summary>
-          <p>No. Every command is shown in the extension panel with <strong>Deny</strong>, <strong>Whitelist This Path</strong>, and <strong>Approve &amp; Run</strong>. A whitelist applies to one web conversation and is cleared when the daemon restarts.</p>
+          <p>No. Every command is shown in the extension panel with <strong>Deny</strong>, <strong>Whitelist This Path</strong>, and <strong>Approve &amp; Run</strong>. A whitelist applies to the path you chose, in every conversation. It is stored in the extension, and a path unused for 15 days is removed automatically. You can review and remove paths in the popup.</p>
         </details>
         <details>
           <summary>What does the license cover?</summary>
