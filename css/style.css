@@ -296,6 +296,12 @@ p { margin: 0 0 1em; }
   min-width: 0;
   max-width: 100%;
 }
+.dl-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: center;
+}
 .dl-card .btn {
   align-self: flex-start;
   max-width: 100%;
