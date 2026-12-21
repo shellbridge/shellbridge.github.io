@@ -41,7 +41,7 @@
       <h2>Summary</h2>
       <ul>
         <li>ShellBridge does not send your prompts, chat content, command output or files to DPAX or to any server we run.</li>
-        <li>The extension makes no network requests of its own.</li>
+        <li>The extension makes no network requests of its own, except when you click Get daemon: it then downloads the ShellBridge release list and file from shellbridge.dpax.fr. Nothing from your chats is sent there.</li>
         <li>The only online check is the license validation for ChatGPT, Claude, DeepSeek and Copilot, made by the local program with Polar (see below).</li>
         <li>The website uses no analytics, advertising, cookies or third-party scripts.</li>
       </ul>
@@ -58,7 +58,7 @@
 
       <h2>Data stored locally</h2>
       <ul>
-        <li><strong>Extension storage</strong> (in your browser profile): the ON/OFF switch, the selected platform, your edited core prompt (if you changed it), your whitelisted paths with the date each was last used (removed after 15 days unused), and a record of commands already executed in each chat, so a command is not run twice after a reload.</li>
+        <li><strong>Extension storage</strong> (in your browser profile): the ON/OFF switch, your edited core prompt (if you changed it), your whitelisted paths with the date each was last used (removed after 15 days unused), and a record of commands already executed in each chat, so a command is not run twice after a reload.</li>
         <li><strong>License cache</strong> (<code>~/.shellbridge/license.json</code>): after a successful license check, a signed record of the result, so the daemon can work during a short network outage.</li>
       </ul>
       <p>
