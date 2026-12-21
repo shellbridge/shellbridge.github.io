@@ -64,7 +64,7 @@
         <li>Keep your key confidential. Do not share it, sell it, or publish it. You are responsible for any use made with your key.</li>
         <li>Keys are checked online with Polar. A successful check is trusted for 24 hours. If the check cannot reach Polar, a cached result is tolerated for up to 7 days. After that, the paid providers stop working until a check succeeds.</li>
         <li>The license cache file is signed for this machine. Copying it, editing it, or moving the clock backwards to extend a license is not permitted. Such a license is denied and must be checked again online.</li>
-        <li>Free use of Gemini is limited to 30 commands per minute. Requests above that limit are refused.</li>
+        <li>Commands from every provider, licensed or free, run at most 30 per minute. Requests above that limit are queued rather than refused, and the queue is capped at 50 waiting commands; only a request that arrives when the queue is full is refused.</li>
       </ul>
 
       <h2 id="provider-changes">Changes to chat providers</h2>
