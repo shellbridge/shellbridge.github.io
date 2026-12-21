@@ -238,6 +238,18 @@ p { margin: 0 0 1em; }
   background: linear-gradient(135deg, var(--accent), var(--accent-2));
 }
 
+/* Demo video */
+.video {
+  margin: 0;
+  background: #040d1f;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+.video video { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; background: #040d1f; }
+.video figcaption { padding: 1rem 1.2rem; border-top: 1px solid var(--border); background: var(--surface); }
+
 /* Providers */
 .providers {
   display: grid;

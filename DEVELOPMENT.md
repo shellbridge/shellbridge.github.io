@@ -25,6 +25,7 @@ site/
 | --- | :---: | --- |
 | `index.html` | Yes | Landing page and FAQ |
 | `css/`, `js/`, `images/` | Yes | Presentation and assets |
+| `images/ShellBridge_Demo.mp4` | With care | Demo video, 1080p H.264/AAC, encoded with `-movflags +faststart` |
 | `downloads/` | **No** | See [downloads/README.md](downloads/README.md) |
 
 ---
@@ -68,3 +69,4 @@ The page describes the current transport. Keep it accurate:
 2. Check the **Download** section.
 3. Check the **FAQ**.
 4. Check the **Privacy** and **Terms** links in the navigation and footer.
+5. Check the **Demo** video plays, with its poster before playback starts.
