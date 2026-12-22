@@ -1,43 +1,43 @@
 {
-  "version": "0.0.10",
-  "tag": "v0.0.10",
-  "published": "2026-12-22T06:56:11Z",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "published": "2026-12-22T06:57:26Z",
   "files": [
     {
       "platform": "windows",
       "name": "ShellBridge.exe",
       "size": 9829376,
-      "sha256": "06ddbadf4f4050b9f88513a88ba56ed18625bdb92fd3af20bcf0d583876086d9"
+      "sha256": "3fc59d39c58de2e9b3f0613ff8d0a9455484f15bd008f6d536ce9a1fdd5671c7"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.10_linux_amd64.deb",
-      "size": 2724714,
-      "sha256": "1858f51bc210d6c3f173ec2649fed859dba1b21bcdf91e9bfc4a0c7c57f2f02c"
+      "name": "shellbridge_0.1.0_linux_amd64.deb",
+      "size": 2724758,
+      "sha256": "2a072ce32d0bd6410bb35d08bc1acd156bdeb86390c8b6e632279c6127a4bcfc"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.10_linux_arm64.deb",
-      "size": 2491942,
-      "sha256": "04ef9a621ecfb6104020687d5a17246689c80724d1e21ee188252b2735329471"
+      "name": "shellbridge_0.1.0_linux_arm64.deb",
+      "size": 2491930,
+      "sha256": "15e36e97cce8b2163386536d9748e916d730bb702cbb4e4715c05bf5bfcc3fc9"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.10_linux_amd64.rpm",
-      "size": 2796224,
-      "sha256": "d00c1be84d47cfb49c3468866bbdc306b32e71fdbff81abee817debfdcbdfaac"
+      "name": "shellbridge_0.1.0_linux_amd64.rpm",
+      "size": 2796263,
+      "sha256": "7ea88c674869c2ade674563d878ae9b6fa396a78cf0880d3a4826832ff7b7fe4"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.0.10_linux_arm64.rpm",
-      "size": 2557708,
-      "sha256": "a066749ad50a36e9876f82007bbc0fcccf33cec8baeef57f4d0e56d7ccdde214"
+      "name": "shellbridge_0.1.0_linux_arm64.rpm",
+      "size": 2557705,
+      "sha256": "d46eff235ec94dbc19254d9576b20df5a38e8a71aa778a638e917a507263d988"
     },
     {
       "platform": "macos",
-      "name": "shellbridge_0.0.10_darwin_all.tar.gz",
-      "size": 10275802,
-      "sha256": "866b3380a0b6b7fe052582de3a83272eb3795426566749b2f3f14b854c1fc579"
+      "name": "shellbridge_0.1.0_darwin_all.tar.gz",
+      "size": 10276916,
+      "sha256": "2fc8a83fc923ea465bd0213e513fbbe7cb6ec9d25b0ea2edb403f91b5242abe9"
     }
   ]
 }
