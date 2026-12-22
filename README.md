@@ -11,8 +11,7 @@
 
 - **Home**: what ShellBridge is, its features, how it works, the demo and the supported providers.
 - **Download** (`download/`): the ShellBridge daemon for Windows, Linux and macOS, with checksums. The list is refreshed by each daemon release.
-- **FAQ** (`faq/`): questions and answers about ShellBridge.
-- **Known issues** (`known-issues/`): install problems we know about and how to get past them.
+- **FAQ** (`faq/`): common questions, then known install issues and how to get past them.
 - **Privacy** and **Terms** pages, linked from the navigation and the footer.
 
 ---

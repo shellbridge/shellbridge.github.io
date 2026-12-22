@@ -17,7 +17,6 @@ site/
 ├── index.html      Landing page: features, how it works, providers, links to the pages below
 ├── download/       Download page (the release block between the markers lives here)
 ├── faq/            FAQ page
-├── known-issues/   Known issues page
 ├── privacy/        Privacy policy
 ├── terms/          Terms of use
 ├── css/            Styles
@@ -30,7 +29,7 @@ site/
 | --- | :---: | --- |
 | `index.html` | Yes | Landing page |
 | `download/index.html` | Between markers only | Download page: the release block is generated |
-| `faq/`, `known-issues/`, `privacy/`, `terms/` | Yes | Pages with the same header and footer as the landing page |
+| `faq/` (includes known issues), `privacy/`, `terms/` | Yes | Pages with the same header and footer as the landing page |
 | `css/`, `js/`, `images/` | Yes | Presentation and assets |
 | `images/ShellBridge_Demo.mp4` | With care | Demo video, 1080p H.264/AAC, encoded with `-movflags +faststart` |
 | `downloads/` | **No** | See [downloads/README.md](downloads/README.md) |
@@ -70,7 +69,7 @@ The page describes the current transport. Keep it accurate:
 
 1. Open `index.html` in a browser, or serve the folder with any static server.
 2. Check the **Download** page (`download/`). Its links point to `../downloads/`.
-3. Check the **FAQ** and **Known issues** pages.
+3. Check the **FAQ** page (known issues are in its second half).
 4. Check the **Privacy** and **Terms** links in the navigation and footer on every page.
 5. Check the **Demo** video plays, with its poster before playback starts.
 6. Check that `#download` in a URL still lands on the Download page.
