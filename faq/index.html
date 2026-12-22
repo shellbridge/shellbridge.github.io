@@ -106,6 +106,19 @@
           <li>If you trust the file, allow it in System Settings &gt; Privacy &amp; Security, then run <code>shellbridge install</code> again.</li>
         </ul>
 
+        <h3>Gemini while signed out: the model loses the task</h3>
+        <p>
+          The signed-out Gemini page does not keep a conversation. Each request carries only the message just
+          submitted, not the turns before it. When ShellBridge pastes a command result back into such a chat, the
+          model receives that result on its own, without the request and the tool calls that produced it. It then
+          loses the task and stops asking for commands, so ShellBridge cannot drive a multi-step session on the
+          signed-out page.
+        </p>
+        <ul>
+          <li>Sign in to Gemini before you use ShellBridge. The signed-in chat keeps its own history and works normally.</li>
+          <li>Or use ChatGPT, Claude, DeepSeek or Copilot, which keep the conversation and need an activated license.</li>
+        </ul>
+
         <p class="fine">Found another problem? Write to <a href="mailto:support@dpax.fr">support@dpax.fr</a> with your operating system and the message you saw.</p>
       </section>
     </div>
