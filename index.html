@@ -128,12 +128,12 @@
           <li>
             <span class="step-num">3</span>
             <h3>Approve each command</h3>
-            <p>When the model needs your machine, it writes a <code>&lt;shell_call&gt;</code> block. The extension catches it and holds it: nothing runs yet. You choose <strong>Deny</strong>, <strong>Whitelist This Path</strong>, or <strong>Approve &amp; Run</strong>. A whitelist trusts that working directory until it has gone 15 days unused, in every conversation.</p>
+            <p>The model first sets a goal for the task with a <code>&lt;shell_goal&gt;</code> block. When the model needs your machine, it writes a <code>&lt;shell_call&gt;</code> block with its own id. The extension catches it and holds it: nothing runs yet. You choose <strong>Deny</strong>, <strong>Whitelist This Path</strong>, or <strong>Approve &amp; Run</strong>. A whitelist trusts that working directory until it has gone 15 days unused, in every conversation.</p>
           </li>
           <li>
             <span class="step-num">4</span>
             <h3>Result goes back</h3>
-            <p>Approved commands run through the daemon inside your workspace, with a timeout and an output cap so a runaway process can't hang the bridge. The output returns to the chat as a <code>&lt;shell_result&gt;</code>, and the model continues from there.</p>
+            <p>Approved commands run through the daemon inside your workspace, with a timeout and an output cap so a runaway process can't hang the bridge. The model can set a longer timeout for a long build. A running card shows the command and its elapsed time. The output returns to the chat as a <code>&lt;shell_result&gt;</code>, and the model continues from there.</p>
           </li>
         </ol>
         <p class="fine center">Gemini is free. ChatGPT, Claude, DeepSeek, and Copilot need a license, which you enter in the popup.</p>
