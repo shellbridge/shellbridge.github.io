@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Download — ShellBridge</title>
+  <meta name="description" content="Download the ShellBridge daemon for Windows, macOS and Linux, with checksums, and get the ShellBridge browser extension.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/icons/32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/icons/16.png">
+  <link rel="apple-touch-icon" href="../images/icons/128.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../" class="brand" aria-label="ShellBridge home">
+        <img src="../images/icons/48.png" width="32" height="32" alt="">
+        <span>ShellBridge</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="../#features">Features</a>
+        <a href="../#how-it-works">How it works</a>
+        <a href="../#demo">Demo</a>
+        <a href="../#providers">Providers</a>
+        <a href="../download/">Download</a>
+        <a href="../faq/">FAQ</a>
+        <a href="../known-issues/">Known issues</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <p class="eyebrow">Download</p>
+      <h1>Download ShellBridge</h1>
+      <p class="section-lead">
+        Install the daemon, then add the extension from your browser's store or load it unpacked from the
+        <a href="https://github.com/shellbridge/shellbridge-ext" target="_blank" rel="noopener">extension's GitHub project</a>.
+        Read the <a href="../known-issues/">known issues</a> before you install on a managed computer.
+      </p>
+
+        <!-- downloads:start -->
+        <p class="fine center" id="dl-version" aria-live="polite">Latest release: v0.1.0 · 2026-12-22</p>
+        <div class="downloads">
+          <div class="dl-card" data-platform="windows">
+            <h3>Windows</h3>
+            <p>Standalone program for Windows 10 and 11.</p>
+            <div class="dl-slot">
+              <a class="btn btn-primary" href="../downloads/ShellBridge_0.1.0.exe" download>Download ShellBridge_0.1.0.exe</a>
+              <p class="dl-meta">9.4 MB · SHA-256 <code>3fc59d39c58de2e9b3f0613ff8d0a9455484f15bd008f6d536ce9a1fdd5671c7</code></p>
+            </div>
+            <p class="fine">Double-click it once to register ShellBridge with your browsers. No installer needed. Managed PCs may block the unsigned program: see <a href="../known-issues/">known issues</a> first.</p>
+          </div>
+          <div class="dl-card" data-platform="macos">
+            <h3>macOS</h3>
+            <p>Standalone program for macOS on Intel and Apple Silicon.</p>
+            <div class="dl-slot">
+              <a class="btn btn-primary" href="../downloads/shellbridge_0.1.0_darwin_all.tar.gz" download>Download shellbridge_0.1.0_darwin_all.tar.gz</a>
+              <p class="dl-meta">9.8 MB · SHA-256 <code>2fc8a83fc923ea465bd0213e513fbbe7cb6ec9d25b0ea2edb403f91b5242abe9</code></p>
+            </div>
+            <p class="fine">Extract the archive, then run shellbridge install in Terminal to register ShellBridge with your browsers. See <a href="../known-issues/">known issues</a> if Gatekeeper blocks it.</p>
+          </div>
+          <div class="dl-card" data-platform="linux">
+            <h3>Linux</h3>
+            <p>.deb and .rpm packages.</p>
+            <div class="dl-slot">
+              <a class="btn btn-primary" href="../downloads/shellbridge_0.1.0_linux_amd64.deb" download>Download shellbridge_0.1.0_linux_amd64.deb</a>
+              <p class="dl-meta">2.6 MB · SHA-256 <code>2a072ce32d0bd6410bb35d08bc1acd156bdeb86390c8b6e632279c6127a4bcfc</code></p>
+              <a class="btn btn-primary" href="../downloads/shellbridge_0.1.0_linux_arm64.deb" download>Download shellbridge_0.1.0_linux_arm64.deb</a>
+              <p class="dl-meta">2.4 MB · SHA-256 <code>15e36e97cce8b2163386536d9748e916d730bb702cbb4e4715c05bf5bfcc3fc9</code></p>
+              <a class="btn btn-primary" href="../downloads/shellbridge_0.1.0_linux_amd64.rpm" download>Download shellbridge_0.1.0_linux_amd64.rpm</a>
+              <p class="dl-meta">2.7 MB · SHA-256 <code>7ea88c674869c2ade674563d878ae9b6fa396a78cf0880d3a4826832ff7b7fe4</code></p>
+              <a class="btn btn-primary" href="../downloads/shellbridge_0.1.0_linux_arm64.rpm" download>Download shellbridge_0.1.0_linux_arm64.rpm</a>
+              <p class="dl-meta">2.4 MB · SHA-256 <code>d46eff235ec94dbc19254d9576b20df5a38e8a71aa778a638e917a507263d988</code></p>
+            </div>
+          </div>
+        </div>
+        <!-- downloads:end -->
+
+        <div class="downloads ext-downloads">
+          <div class="dl-card" data-platform="extension">
+            <h3>Browser extension</h3>
+            <p>Install from your browser's store, or download packages manually from the extension's GitHub releases.</p>
+            <div class="dl-slot">
+              <div class="dl-actions">
+                <a class="btn btn-primary" href="https://addons.mozilla.org/addon/shellbridge/" target="_blank" rel="noopener">Get for Firefox (AMO)</a>
+                <span class="btn btn-disabled" aria-disabled="true">Chrome Web Store (coming soon)</span>
+                <a class="btn btn-ghost" href="https://github.com/shellbridge/shellbridge-ext/releases" target="_blank" rel="noopener">GitHub releases</a>
+              </div>
+              <p class="dl-meta">Each release also provides <code>shellbridge-chrome-&lt;version&gt;.zip</code>, <code>shellbridge-firefox-&lt;version&gt;.zip</code> and <code>SHA256SUMS.txt</code>.</p>
+            </div>
+            <p class="fine">Chromium (until the store listing is live): unzip, then load the folder unpacked from <code>chrome://extensions</code>. Firefox: install directly from <a href="https://addons.mozilla.org/addon/shellbridge/" target="_blank" rel="noopener">addons.mozilla.org</a>, or unzip and load <code>manifest.json</code> temporarily from <code>about:debugging</code>.</p>
+          </div>
+        </div>
+
+      <p class="fine center">
+        Checksums and release notes will be published alongside each installer.
+        Questions about an install? Write to <a href="mailto:support@dpax.fr">support@dpax.fr</a>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand small">
+        <img src="../images/icons/32.png" width="24" height="24" alt="">
+        <span>ShellBridge</span>
+      </div>
+      <p>&copy; <span id="year"></span> DPAX</p>
+      <a href="../download/">Download</a>
+      <a href="../faq/">FAQ</a>
+      <a href="../known-issues/">Known issues</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="mailto:support@dpax.fr">support@dpax.fr</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

@@ -14,7 +14,12 @@ Static site served at **https://shellbridge.dpax.fr/** (`CNAME`), hosted on GitH
 
 ```text
 site/
-├── index.html      Landing page: Download section + FAQ
+├── index.html      Landing page: features, how it works, providers, links to the pages below
+├── download/       Download page (the release block between the markers lives here)
+├── faq/            FAQ page
+├── known-issues/   Known issues page
+├── privacy/        Privacy policy
+├── terms/          Terms of use
 ├── css/            Styles
 ├── js/             Scripts
 ├── images/         Pictures
@@ -23,7 +28,9 @@ site/
 
 | Path | Edit by hand? | Notes |
 | --- | :---: | --- |
-| `index.html` | Yes | Landing page and FAQ |
+| `index.html` | Yes | Landing page |
+| `download/index.html` | Between markers only | Download page: the release block is generated |
+| `faq/`, `known-issues/`, `privacy/`, `terms/` | Yes | Pages with the same header and footer as the landing page |
 | `css/`, `js/`, `images/` | Yes | Presentation and assets |
 | `images/ShellBridge_Demo.mp4` | With care | Demo video, 1080p H.264/AAC, encoded with `-movflags +faststart` |
 | `downloads/` | **No** | See [downloads/README.md](downloads/README.md) |
@@ -32,18 +39,14 @@ site/
 
 ## Download section
 
-The Download block in `index.html` sits between these markers:
+The Download block in `download/index.html` sits between these markers. It is the only copy of the markers in the repo:
 
-```html
-<!-- downloads:start -->
-...
-<!-- downloads:end -->
-```
+The block starts with the `downloads:start` comment and ends with the `downloads:end` comment. Look for them in `download/index.html`.
 
 ```mermaid
 flowchart LR
     M["downloads/manifest.json"] --> S["shellbridge-daemon/<br/>scripts/publish-downloads.sh"]
-    S -- "rewrites only the block" --> I["index.html"]
+    S -- "rewrites only the block" --> I["download/index.html"]
 ```
 
 > [!IMPORTANT]
@@ -66,7 +69,8 @@ The page describes the current transport. Keep it accurate:
 ## Check a change
 
 1. Open `index.html` in a browser, or serve the folder with any static server.
-2. Check the **Download** section.
-3. Check the **FAQ**.
-4. Check the **Privacy** and **Terms** links in the navigation and footer.
+2. Check the **Download** page (`download/`). Its links point to `../downloads/`.
+3. Check the **FAQ** and **Known issues** pages.
+4. Check the **Privacy** and **Terms** links in the navigation and footer on every page.
 5. Check the **Demo** video plays, with its poster before playback starts.
+6. Check that `#download` in a URL still lands on the Download page.

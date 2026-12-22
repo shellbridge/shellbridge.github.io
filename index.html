@@ -9,6 +9,10 @@
   <link rel="icon" type="image/png" sizes="16x16" href="images/icons/16.png">
   <link rel="apple-touch-icon" href="images/icons/128.png">
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    // The download section moved to download/. Old links to #download still land there.
+    if (location.hash === "#download") { location.replace("download/"); }
+  </script>
 </head>
 <body>
 
@@ -23,8 +27,9 @@
         <a href="#how-it-works">How it works</a>
         <a href="#demo">Demo</a>
         <a href="#providers">Providers</a>
-        <a href="#download">Download</a>
-        <a href="#faq">FAQ</a>
+        <a href="download/">Download</a>
+        <a href="faq/">FAQ</a>
+        <a href="known-issues/">Known issues</a>
         <a href="privacy/">Privacy</a>
         <a href="terms/">Terms</a>
       </nav>
@@ -43,7 +48,7 @@
           your approval before it runs.
         </p>
         <div class="cta">
-          <a class="btn btn-primary" href="#download">Download the daemon</a>
+          <a class="btn btn-primary" href="download/">Download the daemon</a>
           <a class="btn btn-ghost" href="#how-it-works">See how it works</a>
           <a class="btn btn-ghost" href="https://buy.polar.sh/polar_cl_G5WwkWQMRf5HWQEvvRTe30yn4V5dMCl2ulh912q64hs" target="_blank" rel="noopener">Buy a license</a>
         </div>
@@ -118,7 +123,7 @@
           <li>
             <span class="step-num">1</span>
             <h3>Install the daemon</h3>
-            <p>Install ShellBridge for your platform. On Windows, ShellBridge.exe needs no installer: double-click it once. It registers the host for your browsers under your user account, never as root or SYSTEM, and then exits. On Linux, install the package and run <code>shellbridge install</code> once. On macOS, extract the archive and run <code>shellbridge install</code> in Terminal once. Nothing listens on a network port.</p>
+            <p>Install ShellBridge for your platform. On Windows, double-click the downloaded <code>ShellBridge_&lt;version&gt;.exe</code> once. It needs no installer. It registers the host for your browsers under your user account, never as root or SYSTEM, and then exits. On Linux, install the package and run <code>shellbridge install</code> once. On macOS, extract the archive and run <code>shellbridge install</code> in Terminal once. Nothing listens on a network port.</p>
           </li>
           <li>
             <span class="step-num">2</span>
@@ -193,96 +198,15 @@
       </div>
     </section>
 
-    <section id="download" class="section alt">
-      <div class="container">
-        <h2>Download</h2>
-        <p class="section-lead">Install the daemon, then add the extension from your browser's store or load it unpacked from the <a href="https://github.com/shellbridge/shellbridge-ext" target="_blank" rel="noopener">extension's GitHub project</a>.</p>
-        <!-- downloads:start -->
-        <p class="fine center" id="dl-version" aria-live="polite">Latest release: v0.1.0 · 2026-12-22</p>
-        <div class="downloads">
-          <div class="dl-card" data-platform="windows">
-            <h3>Windows</h3>
-            <p>Standalone program for Windows 10 and 11.</p>
-            <div class="dl-slot">
-              <a class="btn btn-primary" href="downloads/ShellBridge.exe" download>Download ShellBridge.exe</a>
-              <p class="dl-meta">9.4 MB · SHA-256 <code>3fc59d39c58de2e9b3f0613ff8d0a9455484f15bd008f6d536ce9a1fdd5671c7</code></p>
-            </div>
-            <p class="fine">Double-click it once to register ShellBridge with your browsers. No installer needed.</p>
-          </div>
-          <div class="dl-card" data-platform="macos">
-            <h3>macOS</h3>
-            <p>Standalone program for macOS on Intel and Apple Silicon.</p>
-            <div class="dl-slot">
-              <a class="btn btn-primary" href="downloads/shellbridge_0.1.0_darwin_all.tar.gz" download>Download shellbridge_0.1.0_darwin_all.tar.gz</a>
-              <p class="dl-meta">9.8 MB · SHA-256 <code>2fc8a83fc923ea465bd0213e513fbbe7cb6ec9d25b0ea2edb403f91b5242abe9</code></p>
-            </div>
-            <p class="fine">Extract the archive, then run shellbridge install in Terminal to register ShellBridge with your browsers.</p>
-          </div>
-          <div class="dl-card" data-platform="linux">
-            <h3>Linux</h3>
-            <p>.deb and .rpm packages.</p>
-            <div class="dl-slot">
-              <a class="btn btn-primary" href="downloads/shellbridge_0.1.0_linux_amd64.deb" download>Download shellbridge_0.1.0_linux_amd64.deb</a>
-              <p class="dl-meta">2.6 MB · SHA-256 <code>2a072ce32d0bd6410bb35d08bc1acd156bdeb86390c8b6e632279c6127a4bcfc</code></p>
-              <a class="btn btn-primary" href="downloads/shellbridge_0.1.0_linux_arm64.deb" download>Download shellbridge_0.1.0_linux_arm64.deb</a>
-              <p class="dl-meta">2.4 MB · SHA-256 <code>15e36e97cce8b2163386536d9748e916d730bb702cbb4e4715c05bf5bfcc3fc9</code></p>
-              <a class="btn btn-primary" href="downloads/shellbridge_0.1.0_linux_amd64.rpm" download>Download shellbridge_0.1.0_linux_amd64.rpm</a>
-              <p class="dl-meta">2.7 MB · SHA-256 <code>7ea88c674869c2ade674563d878ae9b6fa396a78cf0880d3a4826832ff7b7fe4</code></p>
-              <a class="btn btn-primary" href="downloads/shellbridge_0.1.0_linux_arm64.rpm" download>Download shellbridge_0.1.0_linux_arm64.rpm</a>
-              <p class="dl-meta">2.4 MB · SHA-256 <code>d46eff235ec94dbc19254d9576b20df5a38e8a71aa778a638e917a507263d988</code></p>
-            </div>
-          </div>
+    <section id="get" class="section alt">
+      <div class="container center">
+        <h2>Get ShellBridge</h2>
+        <p class="section-lead">Download the daemon for Windows, macOS or Linux. Read the answers to common questions, and check the known issues before you install on a managed computer.</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="download/">Download</a>
+          <a class="btn btn-ghost" href="faq/">FAQ</a>
+          <a class="btn btn-ghost" href="known-issues/">Known issues</a>
         </div>
-        <!-- downloads:end -->
-        <div class="downloads ext-downloads">
-          <div class="dl-card" data-platform="extension">
-            <h3>Browser extension</h3>
-            <p>Install from your browser's store, or download packages manually from the extension's GitHub releases.</p>
-            <div class="dl-slot">
-              <div class="dl-actions">
-                <a class="btn btn-primary" href="https://addons.mozilla.org/addon/shellbridge/" target="_blank" rel="noopener">Get for Firefox (AMO)</a>
-                <span class="btn btn-disabled" aria-disabled="true">Chrome Web Store (coming soon)</span>
-                <a class="btn btn-ghost" href="https://github.com/shellbridge/shellbridge-ext/releases" target="_blank" rel="noopener">GitHub releases</a>
-              </div>
-              <p class="dl-meta">Each release also provides <code>shellbridge-chrome-&lt;version&gt;.zip</code>, <code>shellbridge-firefox-&lt;version&gt;.zip</code> and <code>SHA256SUMS.txt</code>.</p>
-            </div>
-            <p class="fine">Chromium (until the store listing is live): unzip, then load the folder unpacked from <code>chrome://extensions</code>. Firefox: install directly from <a href="https://addons.mozilla.org/addon/shellbridge/" target="_blank" rel="noopener">addons.mozilla.org</a>, or unzip and load <code>manifest.json</code> temporarily from <code>about:debugging</code>.</p>
-          </div>
-        </div>
-        <p class="fine center">
-          Checksums and release notes will be published alongside each installer.
-          Questions about an install? Write to <a href="mailto:support@dpax.fr">support@dpax.fr</a>.
-        </p>
-      </div>
-    </section>
-
-    <section id="faq" class="section">
-      <div class="container narrow">
-        <h2>FAQ</h2>
-        <details>
-          <summary>Does the daemon send my files anywhere?</summary>
-          <p>The daemon only listens on your own machine. Commands run locally. What the chat model sees is the command output you approved, sent through the chat provider the way any message is.</p>
-        </details>
-        <details>
-          <summary>How do I connect the extension?</summary>
-          <p>Run ShellBridge once (Windows: double-click <strong>ShellBridge.exe</strong>; Linux and macOS: <code>shellbridge install</code>). Then open the ShellBridge popup and click <strong>Test Connection</strong>. There is no token or address to enter.</p>
-        </details>
-        <details>
-          <summary>Can the model run anything without asking?</summary>
-          <p>No. Every command is shown in the extension panel with <strong>Deny</strong>, <strong>Whitelist This Path</strong>, and <strong>Approve &amp; Run</strong>. A whitelist applies to the path you chose, in every conversation. It is stored in the extension, and a path unused for 15 days is removed automatically. You can review and remove paths in the popup.</p>
-        </details>
-        <details>
-          <summary>What does the license cover?</summary>
-          <p>A license unlocks ChatGPT, Claude, DeepSeek, and Copilot. Enter your key in the popup with <strong>Activate</strong>, or run <code>shellbridge license activate &lt;key&gt;</code>. Keys are checked online and cached, so a short network outage won't interrupt you. You can buy a license <a href="https://buy.polar.sh/polar_cl_G5WwkWQMRf5HWQEvvRTe30yn4V5dMCl2ulh912q64hs" target="_blank" rel="noopener">here</a>.</p>
-        </details>
-        <details>
-          <summary>Does it run as administrator?</summary>
-          <p>Never. The daemon runs under your user account and does not request root or SYSTEM rights.</p>
-        </details>
-        <details>
-          <summary>Which operating systems are supported?</summary>
-          <p>Windows, Linux and macOS (Intel and Apple Silicon). Each stable release ships a standalone ShellBridge.exe for Windows, .deb and .rpm packages for Linux, and one macOS archive.</p>
-        </details>
       </div>
     </section>
 
@@ -303,6 +227,9 @@
         <span>ShellBridge</span>
       </div>
       <p>&copy; <span id="year"></span> DPAX</p>
+      <a href="download/">Download</a>
+      <a href="faq/">FAQ</a>
+      <a href="known-issues/">Known issues</a>
       <a href="privacy/">Privacy</a>
       <a href="terms/">Terms of Use</a>
       <a href="mailto:support@dpax.fr">support@dpax.fr</a>

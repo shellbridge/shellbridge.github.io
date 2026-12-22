@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAQ — ShellBridge</title>
+  <meta name="description" content="Answers to common questions about ShellBridge: what it sends, how to connect the extension, approvals, licenses, administrator rights, updates and supported systems.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/icons/32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/icons/16.png">
+  <link rel="apple-touch-icon" href="../images/icons/128.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../" class="brand" aria-label="ShellBridge home">
+        <img src="../images/icons/48.png" width="32" height="32" alt="">
+        <span>ShellBridge</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="../#features">Features</a>
+        <a href="../#how-it-works">How it works</a>
+        <a href="../#demo">Demo</a>
+        <a href="../#providers">Providers</a>
+        <a href="../download/">Download</a>
+        <a href="../faq/">FAQ</a>
+        <a href="../known-issues/">Known issues</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow">
+      <p class="eyebrow">FAQ</p>
+      <h1>Frequently asked questions</h1>
+      <p class="section-lead">Still stuck? See the <a href="../known-issues/">known issues</a>, or write to <a href="mailto:support@dpax.fr">support@dpax.fr</a>.</p>
+
+      <section id="faq">
+        <details>
+          <summary>Does the daemon send my files anywhere?</summary>
+          <p>The daemon only listens on your own machine. Commands run locally. What the chat model sees is the command output you approved, sent through the chat provider the way any message is.</p>
+        </details>
+        <details>
+          <summary>How do I connect the extension?</summary>
+          <p>Run ShellBridge once (Windows: double-click the downloaded <strong>ShellBridge_&lt;version&gt;.exe</strong>; Linux and macOS: <code>shellbridge install</code>). Then open the ShellBridge popup and click <strong>Test Connection</strong>. There is no token or address to enter.</p>
+        </details>
+        <details>
+          <summary>Can the model run anything without asking?</summary>
+          <p>No. Every command is shown in the extension panel with <strong>Deny</strong>, <strong>Whitelist This Path</strong>, and <strong>Approve &amp; Run</strong>. A whitelist applies to the path you chose, in every conversation. It is stored in the extension, and a path unused for 15 days is removed automatically. You can review and remove paths in the popup.</p>
+        </details>
+        <details>
+          <summary>What does the license cover?</summary>
+          <p>A license unlocks ChatGPT, Claude, DeepSeek, and Copilot. Enter your key in the popup with <strong>Activate</strong>, or run <code>shellbridge license activate &lt;key&gt;</code>. Keys are checked online and cached, so a short network outage won't interrupt you. You can buy a license <a href="https://buy.polar.sh/polar_cl_G5WwkWQMRf5HWQEvvRTe30yn4V5dMCl2ulh912q64hs" target="_blank" rel="noopener">here</a>.</p>
+        </details>
+        <details>
+          <summary>Does it run as administrator?</summary>
+          <p>Never. The daemon runs under your user account and does not request root or SYSTEM rights.</p>
+        </details>
+        <details>
+          <summary>Does it update itself?</summary>
+          <p>No. The daemon never replaces itself. Once a day, the extension adds a short note to the first prompt, and the chat assistant may look up the latest ShellBridge release and tell you when a newer one is out. You install the update yourself from the <a href="../download/">download page</a>.</p>
+        </details>
+        <details>
+          <summary>Which operating systems are supported?</summary>
+          <p>Windows, Linux and macOS (Intel and Apple Silicon). Each stable release ships a standalone Windows program named <code>ShellBridge_&lt;version&gt;.exe</code>, .deb and .rpm packages for Linux, and one macOS archive.</p>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand small">
+        <img src="../images/icons/32.png" width="24" height="24" alt="">
+        <span>ShellBridge</span>
+      </div>
+      <p>&copy; <span id="year"></span> DPAX</p>
+      <a href="../download/">Download</a>
+      <a href="../faq/">FAQ</a>
+      <a href="../known-issues/">Known issues</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="mailto:support@dpax.fr">support@dpax.fr</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

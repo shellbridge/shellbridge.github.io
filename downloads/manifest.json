@@ -5,7 +5,7 @@
   "files": [
     {
       "platform": "windows",
-      "name": "ShellBridge.exe",
+      "name": "ShellBridge_0.1.0.exe",
       "size": 9829376,
       "sha256": "3fc59d39c58de2e9b3f0613ff8d0a9455484f15bd008f6d536ce9a1fdd5671c7"
     },

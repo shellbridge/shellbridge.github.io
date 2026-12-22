@@ -9,8 +9,10 @@
 
 ## What the page contains
 
-- **Download**: the ShellBridge daemon for Windows, Linux and macOS. The list is refreshed by each daemon release.
-- **FAQ**: questions and answers about ShellBridge.
+- **Home**: what ShellBridge is, its features, how it works, the demo and the supported providers.
+- **Download** (`download/`): the ShellBridge daemon for Windows, Linux and macOS, with checksums. The list is refreshed by each daemon release.
+- **FAQ** (`faq/`): questions and answers about ShellBridge.
+- **Known issues** (`known-issues/`): install problems we know about and how to get past them.
 - **Privacy** and **Terms** pages, linked from the navigation and the footer.
 
 ---
@@ -21,7 +23,7 @@ The page tells visitors to install the daemon as follows.
 
 | Platform | Steps |
 | --- | --- |
-| Windows | Double-click `ShellBridge.exe` once to register with the browsers |
+| Windows | Double-click the downloaded `ShellBridge_<version>.exe` once to register with the browsers |
 | Linux | Install the `.deb` or `.rpm`, then run `shellbridge install` |
 | macOS | Extract `shellbridge_<version>_darwin_all.tar.gz`, then run `shellbridge install` in Terminal. One universal file for Intel and Apple Silicon |
 

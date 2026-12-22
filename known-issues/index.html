@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Known issues — ShellBridge</title>
+  <meta name="description" content="Known installation issues with ShellBridge: Windows policies that block an unsigned program, installs that fail while a browser still runs the old copy, and macOS Gatekeeper.">
+  <link rel="icon" type="image/png" sizes="32x32" href="../images/icons/32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../images/icons/16.png">
+  <link rel="apple-touch-icon" href="../images/icons/128.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../" class="brand" aria-label="ShellBridge home">
+        <img src="../images/icons/48.png" width="32" height="32" alt="">
+        <span>ShellBridge</span>
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="../#features">Features</a>
+        <a href="../#how-it-works">How it works</a>
+        <a href="../#demo">Demo</a>
+        <a href="../#providers">Providers</a>
+        <a href="../download/">Download</a>
+        <a href="../faq/">FAQ</a>
+        <a href="../known-issues/">Known issues</a>
+        <a href="../privacy/">Privacy</a>
+        <a href="../terms/">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container narrow">
+      <p class="eyebrow">Known issues</p>
+      <h1>Known issues</h1>
+      <p class="section-lead">Problems we know about and how to get past them. Check here first if an install does not work.</p>
+
+      <h2>Windows: a policy blocks the program</h2>
+      <p>
+        The Windows program is not yet signed with an Authenticode certificate. On a managed computer that
+        enforces Windows Defender Application Control (WDAC) or Smart App Control, a new
+        <code>ShellBridge_&lt;version&gt;.exe</code> can be refused before it runs, or the policy can block the
+        browser from starting it.
+      </p>
+      <ul>
+        <li>Ask your IT administrator to allow the file by its SHA-256 hash, which is listed on the <a href="../download/">download page</a>. Check that the hash matches before you ask.</li>
+        <li>Do not switch off Smart App Control or other protections to get past the block.</li>
+      </ul>
+
+      <h2>Windows: the install fails while a browser runs the old copy</h2>
+      <p>
+        A browser starts the installed copy of ShellBridge (<code>%LOCALAPPDATA%\ShellBridge\ShellBridge.exe</code>)
+        as its native messaging host. While that copy runs, Windows will not replace it, and the install stops
+        with an error.
+      </p>
+      <ul>
+        <li>Close the browsers that use ShellBridge.</li>
+        <li>Run <code>ShellBridge_&lt;version&gt;.exe</code> again to install the new copy.</li>
+        <li>Reload the chat tabs, then click <strong>Test Connection</strong> in the popup.</li>
+      </ul>
+
+      <h2>macOS: Gatekeeper may stop the program</h2>
+      <p>
+        The macOS archive is not signed and notarized with an Apple Developer certificate in every release. macOS
+        Gatekeeper can then refuse to run <code>shellbridge</code> from Terminal, or show a warning that it cannot
+        check the app.
+      </p>
+      <ul>
+        <li>Compare the SHA-256 of the archive with the value on the <a href="../download/">download page</a> before you allow it.</li>
+        <li>If you trust the file, allow it in System Settings &gt; Privacy &amp; Security, then run <code>shellbridge install</code> again.</li>
+      </ul>
+
+      <p class="fine">Found another problem? Write to <a href="mailto:support@dpax.fr">support@dpax.fr</a> with your operating system and the message you saw.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand small">
+        <img src="../images/icons/32.png" width="24" height="24" alt="">
+        <span>ShellBridge</span>
+      </div>
+      <p>&copy; <span id="year"></span> DPAX</p>
+      <a href="../download/">Download</a>
+      <a href="../faq/">FAQ</a>
+      <a href="../known-issues/">Known issues</a>
+      <a href="../privacy/">Privacy</a>
+      <a href="../terms/">Terms of Use</a>
+      <a href="mailto:support@dpax.fr">support@dpax.fr</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

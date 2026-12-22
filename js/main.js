@@ -1,5 +1,5 @@
 // ShellBridge site: small progressive enhancements only. The page works without JavaScript.
-// The Download section is generated into index.html by shellbridge-daemon/scripts/publish-downloads.sh.
+// The Download section is generated into download/index.html by shellbridge-daemon/scripts/publish-downloads.sh.
 (function () {
   "use strict";
 
