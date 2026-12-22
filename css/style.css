@@ -11,7 +11,6 @@
   --accent: #38bdf8;
   --accent-2: #a855f7;
   --ok: #4ade80;
-  --warn: #fbbf24;
   --radius: 14px;
   --shadow: 0 18px 40px rgba(2, 8, 23, 0.45);
   --mono: "Cascadia Code", "Fira Code", Consolas, ui-monospace, monospace;
@@ -278,7 +277,6 @@ p { margin: 0 0 1em; }
 }
 .badge.free { color: var(--ok); background: rgba(74, 222, 128, 0.12); border: 1px solid rgba(74, 222, 128, 0.35); }
 .badge.paid { color: var(--accent); background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.35); }
-.badge.preview { color: var(--warn); background: rgba(251, 191, 36, 0.1); border: 1px solid rgba(251, 191, 36, 0.35); }
 
 /* Downloads */
 .downloads {
