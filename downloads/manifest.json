@@ -1,43 +1,43 @@
 {
-  "version": "0.1.0",
-  "tag": "v0.1.0",
-  "published": "2026-12-22T06:57:26Z",
+  "version": "0.1.1",
+  "tag": "v0.1.1",
+  "published": "2026-12-23T06:56:50Z",
   "files": [
     {
       "platform": "windows",
-      "name": "ShellBridge_0.1.0.exe",
-      "size": 9829376,
-      "sha256": "3fc59d39c58de2e9b3f0613ff8d0a9455484f15bd008f6d536ce9a1fdd5671c7"
+      "name": "ShellBridge_0.1.1.exe",
+      "size": 9829888,
+      "sha256": "75473d502b281e27045ce2939a3de02477b418f13cd737245fcc99ff7c7be323"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.1.0_linux_amd64.deb",
-      "size": 2724758,
-      "sha256": "2a072ce32d0bd6410bb35d08bc1acd156bdeb86390c8b6e632279c6127a4bcfc"
+      "name": "shellbridge_0.1.1_linux_amd64.deb",
+      "size": 2725096,
+      "sha256": "9a5612121091864f844351512bb5cb8229b3495669785fa977a6c4f2d96c2e8c"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.1.0_linux_arm64.deb",
-      "size": 2491930,
-      "sha256": "15e36e97cce8b2163386536d9748e916d730bb702cbb4e4715c05bf5bfcc3fc9"
+      "name": "shellbridge_0.1.1_linux_arm64.deb",
+      "size": 2492462,
+      "sha256": "9c06173d89e4fe613e5ce6c4b4f26435c80e1ca705c367c7c1bdd7de33cb998d"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.1.0_linux_amd64.rpm",
-      "size": 2796263,
-      "sha256": "7ea88c674869c2ade674563d878ae9b6fa396a78cf0880d3a4826832ff7b7fe4"
+      "name": "shellbridge_0.1.1_linux_amd64.rpm",
+      "size": 2796660,
+      "sha256": "9437572142f5a56327766e7d85372ffbed987b1a861cc55da2f183235627933b"
     },
     {
       "platform": "linux",
-      "name": "shellbridge_0.1.0_linux_arm64.rpm",
-      "size": 2557705,
-      "sha256": "d46eff235ec94dbc19254d9576b20df5a38e8a71aa778a638e917a507263d988"
+      "name": "shellbridge_0.1.1_linux_arm64.rpm",
+      "size": 2558019,
+      "sha256": "47cc9185502fc85b8a4849d47a9d89d7b8fbbe2b3add046b2b05f25d2343490d"
     },
     {
       "platform": "macos",
-      "name": "shellbridge_0.1.0_darwin_all.tar.gz",
-      "size": 10276916,
-      "sha256": "2fc8a83fc923ea465bd0213e513fbbe7cb6ec9d25b0ea2edb403f91b5242abe9"
+      "name": "shellbridge_0.1.1_darwin_all.tar.gz",
+      "size": 10275548,
+      "sha256": "c0722fb7f90ea85dd723bd23ee6c172f5be02b09078a5c3fb6f2148dc6512a42"
     }
   ]
 }
