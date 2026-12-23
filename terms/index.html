@@ -34,7 +34,7 @@
     <div class="container narrow">
       <p class="eyebrow">Legal</p>
       <h1>Terms of Use</h1>
-      <p class="fine">Last updated: 21 December 2026</p>
+      <p class="fine">Last updated: 23 December 2026</p>
 
       <p>
         These terms govern your use of the ShellBridge browser extension, the ShellBridge local program
@@ -46,18 +46,17 @@
 
       <h2>Summary</h2>
       <ul>
-        <li>ShellBridge lets a chat model propose shell commands that run on your own computer. You approve every command before it runs.</li>
+        <li>ShellBridge lets a chat model propose shell commands that run on your own computer. Commands it flags as destructive or as reaching outside your workspace wait for your approval; the rest run when the model asks.</li>
         <li>Gemini is free. ChatGPT, Claude, DeepSeek and Copilot require a license key.</li>
         <li>Chat providers can change their websites at any time. When they do, ShellBridge can stop working for that provider for up to 24 hours. See <a href="#provider-changes">Changes to chat providers</a>.</li>
-        <li>You are responsible for the commands you approve and for the results on your machine.</li>
+        <li>You are responsible for the commands that run on your machine, those you approve and those the daemon runs for the model, and for their results.</li>
       </ul>
 
       <h2>The service</h2>
       <p>
         ShellBridge consists of three parts: the browser extension, which reads the chat page you use and
-        shows command requests in a panel; the local program, which runs approved commands inside the
-        workspace you configure and returns the output; and the website, which publishes downloads and
-        documentation. The local program and the extension run on your computer and in your browser. We do
+        shows command requests in a panel; the local program, which runs commands and returns the output; and
+        the website, which publishes downloads and documentation. The local program and the extension run on your computer and in your browser. We do
         not operate a server that runs commands for you.
       </p>
 
@@ -97,16 +96,26 @@
 
       <h2>Approving commands</h2>
       <p>
-        ShellBridge does not run a command until you approve it in the panel. You can deny a command,
-        approve it once, or whitelist its working directory. A whitelist trusts that directory in every
-        conversation until it has gone 15 days without use, after which it is removed automatically.
+        ShellBridge checks each command before it runs and holds the ones it flags. A command is flagged
+        when it matches a destructive pattern (<code>rm</code>, <code>sudo</code>, <code>dd</code>,
+        <code>mkfs</code>, and the SQL keywords <code>DROP</code>, <code>TRUNCATE</code> and
+        <code>DELETE FROM</code>), or when it takes a path argument that resolves outside your workspace.
+        A flagged command does not run until you decide in the panel: you can deny it, approve it once, or
+        whitelist its working directory. A whitelist trusts that directory in every conversation until it
+        has gone 15 days without use, after which it is removed automatically.
       </p>
       <p>
-        Approved commands run with your own user rights. ShellBridge is not a sandbox. The workspace
-        boundary and the timeout and output limits reduce what a command can reach and how long it can run,
-        but they do not prevent a command from reading, changing or deleting files you are allowed to access,
-        or from using the network. You are responsible for reviewing each command before you approve it,
-        for keeping backups of your data, and for the effects of the commands you approve.
+        This check is a fixed set of patterns, not a sandbox or a security boundary, and a command that
+        does not match it runs without asking. A command can reach what the patterns do not describe, and a
+        model can obtain a script from a file or the network and then run it. ShellBridge does not review
+        what that script does.
+      </p>
+      <p>
+        Commands run with your own user rights. The workspace boundary and the timeout and output limits
+        reduce what a command can reach by default and how long it can run, but they do not prevent a
+        command from reading, changing or deleting files you are allowed to access, or from using the
+        network. You are responsible for the commands you let run, for reviewing any command the panel
+        holds before you approve it, for keeping backups of your data, and for the effects of those commands.
       </p>
       <p>
         Chat models can make mistakes, and their output may be wrong, unsafe or unsuitable for your system.

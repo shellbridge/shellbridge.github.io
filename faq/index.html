@@ -39,15 +39,17 @@
       <section id="faq">
         <details>
           <summary>Does the daemon send my files anywhere?</summary>
-          <p>The daemon only listens on your own machine. Commands run locally. What the chat model sees is the command output you approved, sent through the chat provider the way any message is.</p>
+          <p>The daemon only listens on your own machine. Commands run locally. What the chat model sees is the command output, sent back through the chat provider the way any message is.</p>
         </details>
         <details>
           <summary>How do I connect the extension?</summary>
           <p>Run ShellBridge once (Windows: double-click the downloaded <strong>ShellBridge_&lt;version&gt;.exe</strong>; Linux and macOS: <code>shellbridge install</code>). Then open the ShellBridge popup and click <strong>Test Connection</strong>. There is no token or address to enter.</p>
         </details>
         <details>
-          <summary>Can the model run anything without asking?</summary>
-          <p>No. Every command is shown in the extension panel with <strong>Deny</strong>, <strong>Whitelist This Path</strong>, and <strong>Approve &amp; Run</strong>. A whitelist applies to the path you chose, in every conversation. It is stored in the extension, and a path unused for 15 days is removed automatically. You can review and remove paths in the popup.</p>
+          <summary>Which commands ask for my approval?</summary>
+          <p>A command stops in the extension panel when it matches a destructive pattern (<code>rm</code>, <code>sudo</code>, <code>dd</code>, <code>mkfs</code>, or the SQL keywords <code>DROP</code>, <code>TRUNCATE</code> and <code>DELETE FROM</code>), or when it takes a path argument that resolves outside your workspace. It then waits for <strong>Deny</strong>, <strong>Whitelist This Path</strong>, or <strong>Approve &amp; Run</strong>.</p>
+          <p>Everything else runs straight away, and the panel shows it on the running card. This is a set of patterns, not a sandbox: a command that does something unusual without matching one, or a script the model obtains and then runs, is not stopped. Keep that in mind before you let a model work in a folder you care about.</p>
+          <p>A whitelist applies to the path you chose, for the destructive and out-of-workspace checks above, in every conversation. It is stored in the extension, and a path unused for 15 days is removed automatically. You can review and remove paths in the popup.</p>
         </details>
         <details>
           <summary>What does the license cover?</summary>

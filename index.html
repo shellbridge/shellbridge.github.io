@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ShellBridge — Bridge your web chat models to your local shell</title>
-  <meta name="description" content="ShellBridge is a local daemon and browser extension that lets web chat models work with your local shell, inside a workspace you choose and with every command under your approval.">
+  <meta name="description" content="ShellBridge is a local daemon and browser extension that lets web chat models work with your local shell, inside a workspace you choose, with destructive commands held for your approval.">
   <link rel="icon" type="image/png" sizes="32x32" href="images/icons/32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="images/icons/16.png">
   <link rel="apple-touch-icon" href="images/icons/128.png">
@@ -42,8 +42,8 @@
         <h1>Give your chat model a <span class="grad">bridge</span> to your machine.</h1>
         <p class="lead">
           ShellBridge is a small local daemon plus a browser extension. Your web chat model can run
-          shell commands on your computer, inside a workspace you choose, and every command waits for
-          your approval before it runs.
+          shell commands on your computer, inside a workspace you choose, and it stops at the panel
+          before anything destructive or outside your workspace.
         </p>
         <div class="cta">
           <a class="btn btn-primary" href="download/">Download the daemon</a>
@@ -75,14 +75,14 @@
             <p>Models run real commands on your machine: build, test, search, edit, inspect logs. No copy-paste loop.</p>
           </article>
           <article class="card">
-            <div class="icon" aria-hidden="true">&#128274;</div>
-            <h3>Approval for every command</h3>
-            <p>Each command appears in the panel first. Approve it, deny it, or whitelist a path so commands there run without asking. Whitelisted paths are removed after 15 days unused.</p>
+            <div class="icon" aria-hidden="true">&#128260;</div>
+            <h3>Batched calls</h3>
+            <p>One model reply can request several commands. They run in order, up to six at a time, and every result comes back in a single message, so a multi-step inspection costs one round trip instead of one per command.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true">&#128193;</div>
             <h3>Workspace boundary</h3>
-            <p>Set a workspace folder and the daemon keeps commands inside it. The default is the folder you start it from.</p>
+            <p>Set a workspace folder and commands default to it. Anything that reaches outside it is held for your approval first. The default is your home directory.</p>
           </article>
           <article class="card">
             <div class="icon" aria-hidden="true">&#127968;</div>
@@ -130,13 +130,13 @@
           </li>
           <li>
             <span class="step-num">3</span>
-            <h3>Approve each command</h3>
-            <p>The model first sets a goal for the task with a <code>&lt;shell_goal&gt;</code> block. When the model needs your machine, it writes a <code>&lt;shell_call&gt;</code> block with its own id. The extension catches it and holds it: nothing runs yet. You choose <strong>Deny</strong>, <strong>Whitelist This Path</strong>, or <strong>Approve &amp; Run</strong>. A whitelist trusts that working directory until it has gone 15 days unused, in every conversation.</p>
+            <h3>Watch the panel</h3>
+            <p>The model first sets a goal for the task with a <code>&lt;shell_goal&gt;</code> block. When it needs your machine, it writes a <code>&lt;shell_call&gt;</code> block with its own id. The extension catches it: ordinary commands run and their results come back, while a command that deletes, elevates, formats, or reaches outside your workspace stops in the panel. For those you choose <strong>Deny</strong>, <strong>Whitelist This Path</strong>, or <strong>Approve &amp; Run</strong>. A whitelist trusts that working directory until it has gone 15 days unused, in every conversation.</p>
           </li>
           <li>
             <span class="step-num">4</span>
             <h3>Result goes back</h3>
-            <p>Approved commands run through the daemon inside your workspace, with a timeout and an output cap so a runaway process can't hang the bridge. The model can set a longer timeout for a long build. A running card shows the command and its elapsed time. The output returns to the chat as a <code>&lt;shell_result&gt;</code>, and the model continues from there.</p>
+            <p>Commands run through the daemon with your workspace as the default directory, under a timeout and an output cap so a runaway process can't hang the bridge. The model can set a longer timeout for a long build. A running card shows the command and its elapsed time. The output returns to the chat as a <code>&lt;shell_result&gt;</code>, and the model continues from there.</p>
           </li>
         </ol>
         <p class="fine center">Gemini is free. ChatGPT, Claude, DeepSeek, and Copilot need a license, which you enter in the popup.</p>
@@ -156,7 +156,7 @@
             <a href="images/ShellBridge_Demo.mp4" download>download it</a> instead.
           </video>
           <figcaption class="fine">
-            A conversation drives the local shell: the model asks, the panel waits for approval, the daemon runs the command, and the result goes back to the chat.
+            A conversation drives the local shell: the model asks, the daemon runs the command, and the result goes back to the chat.
           </figcaption>
         </figure>
       </div>
