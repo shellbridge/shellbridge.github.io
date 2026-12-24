@@ -58,6 +58,7 @@ p { margin: 0 0 1em; }
 .container { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
 .narrow { width: min(760px, 100% - 2.5rem); margin-inline: auto; }
 .center { text-align: center; }
+.center .section-lead { margin-inline: auto; }
 .section { padding: 5.5rem 0; }
 .section.alt { background: linear-gradient(180deg, transparent, rgba(15, 36, 82, 0.5), transparent); }
 .section-lead { color: var(--muted); font-size: 1.1rem; max-width: 60ch; margin-bottom: 2.5rem; }
@@ -262,11 +263,13 @@ p { margin: 0 0 1em; }
   padding: 1.3rem;
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 0.35rem;
 }
 .provider h3 { margin: 0; }
 .provider .host { color: var(--muted); font-size: 0.85rem; font-family: var(--mono); margin: 0; word-break: break-all; }
-.provider .badge { margin-top: 0.5rem; align-self: flex-start; }
+.provider .badge { margin-top: 0.5rem; }
 .badge {
   display: inline-block;
   font-size: 0.78rem;
@@ -333,6 +336,7 @@ p { margin: 0 0 1em; }
 }
 
 /* FAQ */
+.faq-title { white-space: nowrap; font-size: clamp(1.25rem, 4vw, 3rem); }
 details {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -364,12 +368,28 @@ details p { color: var(--muted); margin: 0.8rem 0 0; }
 }
 .faq-code code { background: none; border: 0; padding: 0; color: #f1f5ff; font-size: 0.95rem; }
 
+/* Known issues: each problem is a separate card */
+#known-issues { margin-top: 4.5rem; padding-top: 3rem; border-top: 1px solid var(--border); }
+#known-issues > h2 { margin-bottom: 0.75rem; }
+#known-issues > .section-lead { margin-bottom: 1.5rem; }
+#known-issues .issue {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+}
+#known-issues .issue h3 { margin: 0 0 0.75rem; font-size: 1.1rem; }
+#known-issues .issue p { margin: 0 0 0.9rem; line-height: 1.7; color: var(--muted); }
+#known-issues .issue ul { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.6rem; line-height: 1.6; color: var(--muted); }
+#known-issues .fine { margin-top: 2rem; }
+
 /* Contact */
 .contact {
   background: radial-gradient(700px 300px at 50% 0%, rgba(168, 85, 247, 0.2), transparent 70%);
   border-top: 1px solid var(--border);
 }
-.contact .section-lead { margin-inline: auto; }
 .contact .btn { font-size: 1.15rem; padding: 0.95rem 1.8rem; }
 
 /* Footer */

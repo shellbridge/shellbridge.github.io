@@ -33,7 +33,7 @@
   <main class="section">
     <div class="container narrow">
       <p class="eyebrow">FAQ</p>
-      <h1>Frequently asked questions</h1>
+      <h1 class="faq-title">Frequently asked questions</h1>
       <p class="section-lead">Still stuck? See the <a href="#known-issues">known issues</a>, or write to <a href="mailto:support@dpax.fr">support@dpax.fr</a>.</p>
 
       <section id="faq">
@@ -73,51 +73,59 @@
         <h2>Known issues</h2>
         <p class="section-lead">Problems we know about and how to get past them. Check here first if an install does not work.</p>
 
-        <h3>Windows: a policy blocks the program</h3>
-        <p>
-          The Windows program is not yet signed with an Authenticode certificate. On a managed computer that
-          enforces Windows Defender Application Control (WDAC) or Smart App Control, a new
-          <code>ShellBridge_&lt;version&gt;.exe</code> can be refused before it runs, or the policy can block the
-          browser from starting it.
-        </p>
-        <ul>
-          <li>Ask your IT administrator to allow the file by its SHA-256 hash, which is listed on the <a href="../download/">download page</a>. Check that the hash matches before you ask.</li>
-          <li>Do not switch off Smart App Control or other protections to get past the block.</li>
-        </ul>
+        <article class="issue">
+          <h3>Windows: a policy blocks the program</h3>
+          <p>
+            The Windows program is not yet signed with an Authenticode certificate. On a managed computer that
+            enforces Windows Defender Application Control (WDAC) or Smart App Control, a new
+            <code>ShellBridge_&lt;version&gt;.exe</code> can be refused before it runs, or the policy can block the
+            browser from starting it.
+          </p>
+          <ul>
+            <li>Ask your IT administrator to allow the file by its SHA-256 hash, which is listed on the <a href="../download/">download page</a>. Check that the hash matches before you ask.</li>
+            <li>Do not switch off Smart App Control or other protections to get past the block.</li>
+          </ul>
+        </article>
 
-        <h3>Windows: the install fails while a browser runs the old copy</h3>
-        <p>
-          A browser starts the installed copy of ShellBridge (<code>%LOCALAPPDATA%\ShellBridge\ShellBridge.exe</code>)
-          as its native messaging host. While that copy runs, Windows will not replace it, and the install stops
-          with an error.
-        </p>
-        <ul>
-          <li>Close the browsers that use ShellBridge.</li>
-          <li>Run <code>ShellBridge_&lt;version&gt;.exe</code> again to install the new copy.</li>
-          <li>Reload the chat tabs, then click <strong>Test Connection</strong> in the popup.</li>
-        </ul>
+        <article class="issue">
+          <h3>Windows: the install fails while a browser runs the old copy</h3>
+          <p>
+            A browser starts the installed copy of ShellBridge (<code>%LOCALAPPDATA%\ShellBridge\ShellBridge.exe</code>)
+            as its native messaging host. While that copy runs, Windows will not replace it, and the install stops
+            with an error.
+          </p>
+          <ul>
+            <li>Close the browsers that use ShellBridge.</li>
+            <li>Run <code>ShellBridge_&lt;version&gt;.exe</code> again to install the new copy.</li>
+            <li>Reload the chat tabs, then click <strong>Test Connection</strong> in the popup.</li>
+          </ul>
+        </article>
 
-        <h3>macOS: Gatekeeper may stop the program</h3>
-        <p>
-          The macOS archive is not signed and notarized with an Apple Developer certificate in every release. macOS
-          Gatekeeper can then refuse to run <code>shellbridge</code> from Terminal, or show a warning that it cannot
-          check the app.
-        </p>
-        <ul>
-          <li>Compare the SHA-256 of the archive with the value on the <a href="../download/">download page</a> before you allow it.</li>
-          <li>If you trust the file, allow it in System Settings &gt; Privacy &amp; Security, then run <code>shellbridge install</code> again.</li>
-        </ul>
+        <article class="issue">
+          <h3>macOS: Gatekeeper may stop the program</h3>
+          <p>
+            The macOS archive is not signed and notarized with an Apple Developer certificate in every release. macOS
+            Gatekeeper can then refuse to run <code>shellbridge</code> from Terminal, or show a warning that it cannot
+            check the app.
+          </p>
+          <ul>
+            <li>Compare the SHA-256 of the archive with the value on the <a href="../download/">download page</a> before you allow it.</li>
+            <li>If you trust the file, allow it in System Settings &gt; Privacy &amp; Security, then run <code>shellbridge install</code> again.</li>
+          </ul>
+        </article>
 
-        <h3>Gemini: sign in before you start</h3>
-        <p>
-          ShellBridge needs the signed-in Gemini chat. Only that chat keeps the conversation, so the model can
-          follow a command result back to the request that produced it. On the signed-out page the model loses
-          the task and stops asking for commands.
-        </p>
-        <ul>
-          <li>Sign in to Gemini, then click <strong>Send Core Prompt</strong>.</li>
-          <li>Or use ChatGPT, Claude, DeepSeek or Copilot, which need an activated license.</li>
-        </ul>
+        <article class="issue">
+          <h3>Gemini: sign in before you start</h3>
+          <p>
+            ShellBridge needs the signed-in Gemini chat. Only that chat keeps the conversation, so the model can
+            follow a command result back to the request that produced it. On the signed-out page the model loses
+            the task and stops asking for commands.
+          </p>
+          <ul>
+            <li>Sign in to Gemini, then click <strong>Send Core Prompt</strong>.</li>
+            <li>Or use ChatGPT, Claude, DeepSeek or Copilot, which need an activated license.</li>
+          </ul>
+        </article>
 
         <p class="fine">Found another problem? Write to <a href="mailto:support@dpax.fr">support@dpax.fr</a> with your operating system and the message you saw.</p>
       </section>
